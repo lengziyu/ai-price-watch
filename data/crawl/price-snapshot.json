@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:37:32.815Z",
+  "generatedAt": "2026-12-01T02:19:05.252Z",
   "crawlPolicy": "Fetches public HTML only, preserves source URLs, and records extraction confidence for manual review before publishing.",
   "targets": 13,
   "results": [
@@ -12,11 +12,11 @@
       "sourceLabel": "ChatGPT Pricing",
       "url": "https://chatgpt.com/zh-Hans-CN/pricing/",
       "ok": true,
-      "fetchedAt": "2026-11-29T20:37:31.793Z",
+      "fetchedAt": "2026-12-01T02:19:02.315Z",
       "title": "套餐和价格 | ChatGPT",
       "description": "比较 ChatGPT Plus、Pro、Business 和 Enterprise 套餐及价格，了解月付和年付选项。",
       "status": 200,
-      "byteLength": 1259292,
+      "byteLength": 1333142,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -54,11 +54,11 @@
       "sourceLabel": "Codex Pricing",
       "url": "https://developers.openai.com/codex/pricing?codex-usage-limits=business&codex-pricing-plans=business-enterprise",
       "ok": true,
-      "fetchedAt": "2026-11-29T20:37:31.829Z",
+      "fetchedAt": "2026-12-01T02:19:02.352Z",
       "title": "Pricing | ChatGPT Learn",
       "description": "ChatGPT Work and Codex are included in your ChatGPT Free, Go, Plus, Pro, Business, Edu, or Enterprise plan",
       "status": 200,
-      "byteLength": 754729,
+      "byteLength": 751617,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -229,11 +229,11 @@
       "sourceLabel": "Claude Pricing",
       "url": "https://claude.com/pricing",
       "ok": true,
-      "fetchedAt": "2026-11-29T20:37:31.831Z",
+      "fetchedAt": "2026-12-01T02:19:02.354Z",
       "title": "Plans & pricing | Claude by Anthropic",
       "description": "Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.",
       "status": 200,
-      "byteLength": 1448317,
+      "byteLength": 1458376,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -408,7 +408,7 @@
       "sourceLabel": "Google AI Plans",
       "url": "https://gemini.google/us/subscriptions/?hl=en",
       "ok": true,
-      "fetchedAt": "2026-11-29T20:37:31.833Z",
+      "fetchedAt": "2026-12-01T02:19:02.355Z",
       "title": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more",
       "description": "Get access to the best of Google AI including Gemini 4 Neon, video generation, Deep Research, and much more. Choose the right plan for you.",
       "status": 200,
@@ -495,44 +495,88 @@
       "sourceLabel": "Cursor Pricing",
       "url": "https://cursor.com/cn/pricing",
       "ok": true,
-      "fetchedAt": "2026-11-29T20:37:31.834Z",
-      "title": "Cursor · 定价",
-      "description": "选择适合您的规划",
+      "fetchedAt": "2026-12-01T02:19:02.356Z",
+      "title": "Pricing | Grok",
+      "description": "Compare plans — Free, Plus, Premium, Super, Ultra, Teams, and Enterprise. One subscription. Access to everything.",
       "status": 200,
-      "byteLength": 429156,
+      "byteLength": 218111,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
         "priceSignals": [
           {
+            "value": "$ 0",
+            "context": "e plan. Try Grok for free Contact Sales Personal Teams API Free $ 0 Plus $ 8 Premium $ 30 Super $ 100 Ultra $ 200 Free $ 0 /month G"
+          },
+          {
+            "value": "$ 8",
+            "context": "ry Grok for free Contact Sales Personal Teams API Free $ 0 Plus $ 8 Premium $ 30 Super $ 100 Ultra $ 200 Free $ 0 /month Get starte"
+          },
+          {
+            "value": "$ 30",
+            "context": "free Contact Sales Personal Teams API Free $ 0 Plus $ 8 Premium $ 30 Super $ 100 Ultra $ 200 Free $ 0 /month Get started Limited AI"
+          },
+          {
+            "value": "$ 100",
+            "context": "t Sales Personal Teams API Free $ 0 Plus $ 8 Premium $ 30 Super $ 100 Ultra $ 200 Free $ 0 /month Get started Limited AI usage AI fea"
+          },
+          {
+            "value": "$ 200",
+            "context": "onal Teams API Free $ 0 Plus $ 8 Premium $ 30 Super $ 100 Ultra $ 200 Free $ 0 /month Get started Limited AI usage AI features Limite"
+          },
+          {
             "value": "$0",
-            "context": "助 ↗ 工作坊 论坛 ↗ 招聘 模型 → 产品 → 企业 定价 资源 → 登录 联系 联系销售 下载 定价 个人 团队版 免费 $0 /月 开始使用 开始使用： 有限 AI 用量 AI 功能 智能体请求次数有限 聊天请求次数有限 功能 ✓ 发布、回复和关注 P"
+            "context": "are Compare features across plans. Personal Teams Features Free $0 /month Get started Plus $8 /month Get Plus Free Plus Premium Su"
           },
           {
             "value": "$8",
-            "context": "开始使用 开始使用： 有限 AI 用量 AI 功能 智能体请求次数有限 聊天请求次数有限 功能 ✓ 发布、回复和关注 Plus $8 /月 获取 Plus 我们的入门规划： 共享 AI 共享用量池 AI 功能 Cursor Grok 聊天、语音、Imagine"
+            "context": "plans. Personal Teams Features Free $0 /month Get started Plus $8 /month Get Plus Free Plus Premium Super Premium $30 /month Get"
           },
           {
             "value": "$30",
-            "context": "高级版认证标志 ✓ 更少的时间线广告 ✓ 增强版创作者工具 ✓ 高级分析 *此规划仅有 Grok 模型可用 高级版 最受欢迎 $30 /月 获取高级版 包含 Plus 的所有内容，以及： 4x 相比 Plus 增加的用量 AI 功能 ✓ 最新 Grok 模型"
+            "context": "started Plus $8 /month Get Plus Free Plus Premium Super Premium $30 /month Get Premium Super $100 /month Get Super Free Plus Super"
           },
           {
             "value": "$100",
-            "context": "持无广告滚动浏览 ✓ 首选 @用户名 ✓ 更高的回复曝光提升 *第三方模型在 Cursor 中可用，按用量单独计费 Super $100 /月 获取 Super 包含高级版的全部功能，另享： 15x 相比 Plus 增加的用量 AI 功能 ✓ 高峰时段优先访问模型"
+            "context": "us Free Plus Premium Super Premium $30 /month Get Premium Super $100 /month Get Super Free Plus Super Ultra Ultra $200 /month Get Ul"
           },
           {
             "value": "$200",
-            "context": "Plus 增加的用量 AI 功能 ✓ 高峰时段优先访问模型 *第三方模型在 Cursor 中可用，按用量单独计费 Ultra $200 /月 获取 Ultra 包含 Super 的全部功能与权益，以及： 50x 相比 Plus 增加的用量 AI 功能 ✓ 最早访"
+            "context": "Premium Super $100 /month Get Super Free Plus Super Ultra Ultra $200 /month Get Ultra Usage Limited Basic 4x Plus 15x Plus 50x Plus"
           }
         ],
         "planSignals": [
           {
+            "value": "Business",
+            "context": "Pricing | Grok Products Business Developer Resources Pricing Contact Sales Try Grok Try Grok Gro"
+          },
+          {
+            "value": "free",
+            "context": "k Build, Grok Bot and your X benefits on one plan. Try Grok for free Contact Sales Personal Teams API Free $ 0 Plus $ 8 Premium $ 30"
+          },
+          {
             "value": "Plus",
-            "context": "0 /月 开始使用 开始使用： 有限 AI 用量 AI 功能 智能体请求次数有限 聊天请求次数有限 功能 ✓ 发布、回复和关注 Plus $8 /月 获取 Plus 我们的入门规划： 共享 AI 共享用量池 AI 功能 Cursor Grok 聊天、语音、Imag"
+            "context": "an. Try Grok for free Contact Sales Personal Teams API Free $ 0 Plus $ 8 Premium $ 30 Super $ 100 Ultra $ 200 Free $ 0 /month Get st"
+          },
+          {
+            "value": "Premium",
+            "context": "rok for free Contact Sales Personal Teams API Free $ 0 Plus $ 8 Premium $ 30 Super $ 100 Ultra $ 200 Free $ 0 /month Get started Limite"
           },
           {
             "value": "Ultra",
-            "context": "15x 相比 Plus 增加的用量 AI 功能 ✓ 高峰时段优先访问模型 *第三方模型在 Cursor 中可用，按用量单独计费 Ultra $200 /月 获取 Ultra 包含 Super 的全部功能与权益，以及： 50x 相比 Plus 增加的用量 AI 功能"
+            "context": "s Personal Teams API Free $ 0 Plus $ 8 Premium $ 30 Super $ 100 Ultra $ 200 Free $ 0 /month Get started Limited AI usage AI features"
+          },
+          {
+            "value": "agent",
+            "context": "d AI usage AI features Limited Chat requests Limited Grok Build agent requests X features Post, reply, and follow Plus $ 8 /month Get"
+          },
+          {
+            "value": "team",
+            "context": "Earliest access to new features Priority access at peak times A team of experts for the hardest questions X features Ad-free scrolli"
+          },
+          {
+            "value": "Enterprise",
+            "context": "cluded Not included Included Included Included Show all 36 rows Enterprise Need a custom plan? Talk to our sales team about custom rate li"
           }
         ]
       }
@@ -546,7 +590,7 @@
       "sourceLabel": "DeepSeek API Pricing",
       "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
       "ok": true,
-      "fetchedAt": "2026-11-29T20:37:31.835Z",
+      "fetchedAt": "2026-12-01T02:19:02.357Z",
       "title": "模型 & 价格 | DeepSeek API Docs",
       "description": "下表所列模型价格以“百万 tokens”为单位。Token 是模型用来表示自然语言文本的最小单位，可以是一个词、一个数字或一个标点符号等。我们将根据模型输入和输出的总 token 数进行计量计费。",
       "status": 200,
@@ -661,11 +705,11 @@
       "sourceLabel": "Copilot Plans",
       "url": "https://github.com/features/copilot/plans",
       "ok": true,
-      "fetchedAt": "2026-11-29T20:37:31.836Z",
+      "fetchedAt": "2026-12-01T02:19:02.358Z",
       "title": "GitHub Copilot · Plans & pricing for every developer & team · GitHub · GitHub",
       "description": "See plans and pricing for GitHub Copilot. Accelerate your software development with our AI coding agent and agentic tools.",
       "status": 200,
-      "byteLength": 1063666,
+      "byteLength": 1064704,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -796,7 +840,7 @@
       "sourceLabel": "Copilot Billing",
       "url": "https://docs.github.com/copilot/reference/copilot-billing/models-and-pricing",
       "ok": true,
-      "fetchedAt": "2026-11-29T20:37:31.837Z",
+      "fetchedAt": "2026-12-01T02:19:02.359Z",
       "title": "GitHub Copilot 的模型和定价 - GitHub 文档",
       "description": "查看 GitHub Copilot 中可用模型的按词元定价方式以及各种计划的超额用量的参考价格。",
       "status": 200,
@@ -967,7 +1011,7 @@
       "sourceLabel": "X Premium Help",
       "url": "https://help.x.com/en/using-x/x-premium",
       "ok": true,
-      "fetchedAt": "2026-11-29T20:37:31.838Z",
+      "fetchedAt": "2026-12-01T02:19:02.360Z",
       "title": "Just a moment...",
       "description": "",
       "status": 200,
@@ -993,7 +1037,7 @@
       "sourceLabel": "Premium+ Pricing",
       "url": "https://help.x.com/en/premium-plus-price-update",
       "ok": true,
-      "fetchedAt": "2026-11-29T20:37:31.840Z",
+      "fetchedAt": "2026-12-01T02:19:02.362Z",
       "title": "Just a moment...",
       "description": "",
       "status": 200,
@@ -1023,7 +1067,7 @@
       "sourceLabel": "Pro Perks",
       "url": "https://www.perplexity.ai/properks/",
       "ok": false,
-      "fetchedAt": "2026-11-29T20:37:31.841Z",
+      "fetchedAt": "2026-12-01T02:19:02.363Z",
       "error": "HTTP 403 Forbidden"
     },
     {
@@ -1035,11 +1079,11 @@
       "sourceLabel": "Enterprise Pricing FAQ",
       "url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
       "ok": true,
-      "fetchedAt": "2026-11-29T20:37:31.842Z",
+      "fetchedAt": "2026-12-01T02:19:02.363Z",
       "title": "Enterprise pricing and billing: Frequently asked questions - Perplexity Help Center",
       "description": "Answers to common questions about Enterprise Pro and Enterprise Max pricing, invoices, and seat billing.",
       "status": 200,
-      "byteLength": 227035,
+      "byteLength": 226648,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1100,11 +1144,11 @@
           },
           {
             "value": "starter",
-            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"starter-pricing\",\"enabled\":true,\"variant\":{\"name\":\"control\",\"enabled\":t"
+            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"starter-pricing\",\"enabled\":true,\"variant\":{\"name\":\"treatment\",\"enabled\""
           },
           {
             "value": "Business",
-            "context": "ty-pro-airtel-promo\"},{\"title\":\"Perplexity and American Express Business Promotion\",\"href\":\"/help-center/en/articles/20261002-perplexity"
+            "context": "ty-pro-airtel-promo\"},{\"title\":\"Perplexity and American Express Business Experience and Offers\",\"href\":\"/help-center/en/articles/2026100"
           },
           {
             "value": "student",
@@ -1122,11 +1166,11 @@
       "sourceLabel": "Connectors Pricing",
       "url": "https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack",
       "ok": true,
-      "fetchedAt": "2026-11-29T20:37:31.842Z",
+      "fetchedAt": "2026-12-01T02:19:02.364Z",
       "title": "Using the Connector for Slack - Perplexity Help Center",
       "description": "Leverage Slack information for seamless collaboration and rich insights directly in Perplexity.",
       "status": 200,
-      "byteLength": 229204,
+      "byteLength": 228813,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1199,7 +1243,7 @@
           },
           {
             "value": "Business",
-            "context": "ty-pro-airtel-promo\"},{\"title\":\"Perplexity and American Express Business Promotion\",\"href\":\"/help-center/en/articles/20261002-perplexity"
+            "context": "ty-pro-airtel-promo\"},{\"title\":\"Perplexity and American Express Business Experience and Offers\",\"href\":\"/help-center/en/articles/2026100"
           },
           {
             "value": "student",
