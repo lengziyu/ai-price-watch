@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:19:05.252Z",
+  "generatedAt": "2026-12-02T10:57:23.748Z",
   "crawlPolicy": "Fetches public HTML only, preserves source URLs, and records extraction confidence for manual review before publishing.",
   "targets": 13,
   "results": [
@@ -12,11 +12,11 @@
       "sourceLabel": "ChatGPT Pricing",
       "url": "https://chatgpt.com/zh-Hans-CN/pricing/",
       "ok": true,
-      "fetchedAt": "2026-12-01T02:19:02.315Z",
+      "fetchedAt": "2026-12-02T10:57:21.266Z",
       "title": "套餐和价格 | ChatGPT",
       "description": "比较 ChatGPT Plus、Pro、Business 和 Enterprise 套餐及价格，了解月付和年付选项。",
       "status": 200,
-      "byteLength": 1333142,
+      "byteLength": 1258065,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -54,11 +54,11 @@
       "sourceLabel": "Codex Pricing",
       "url": "https://developers.openai.com/codex/pricing?codex-usage-limits=business&codex-pricing-plans=business-enterprise",
       "ok": true,
-      "fetchedAt": "2026-12-01T02:19:02.352Z",
+      "fetchedAt": "2026-12-02T10:57:21.302Z",
       "title": "Pricing | ChatGPT Learn",
       "description": "ChatGPT Work and Codex are included in your ChatGPT Free, Go, Plus, Pro, Business, Edu, or Enterprise plan",
       "status": 200,
-      "byteLength": 751617,
+      "byteLength": 751602,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -229,11 +229,11 @@
       "sourceLabel": "Claude Pricing",
       "url": "https://claude.com/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-01T02:19:02.354Z",
+      "fetchedAt": "2026-12-02T10:57:21.304Z",
       "title": "Plans & pricing | Claude by Anthropic",
       "description": "Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.",
       "status": 200,
-      "byteLength": 1458376,
+      "byteLength": 1473397,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -353,8 +353,20 @@
         ],
         "planSignals": [
           {
-            "value": "Enterprise",
-            "context": "Claude Academy Community Developer blog Developer docs Console Enterprise Enterprise Overview Claude Code for Enterprise Claude Platform"
+            "value": "Pro",
+            "context": "search preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers. Claude Security Claude Science Art"
+          },
+          {
+            "value": "Max",
+            "context": "h preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers. Claude Security Claude Science Artifact"
+          },
+          {
+            "value": "Ultra",
+            "context": "is available by waitlist today, starting with US Pro, Max, and Ultra subscribers. Claude Security Claude Science Artifacts Design Co"
+          },
+          {
+            "value": "enterprise",
+            "context": "deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout Developer docs Console Enterprise Products Overview Cla"
           },
           {
             "value": "education",
@@ -362,27 +374,15 @@
           },
           {
             "value": "Team",
-            "context": "k questions about this page Copy as markdown Pricing Individual Team & Enterprise API Free Try Claude $0 Free for everyone Try Claud"
+            "context": "de Academy Courses Tutorials Use cases Pricing Plans Individual Team & Enterprise API Help choosing Not sure which plan fits? Chat w"
           },
           {
             "value": "Free",
             "context": "page Copy as markdown Pricing Individual Team & Enterprise API Free Try Claude $0 Free for everyone Try Claude Limited usage every"
           },
           {
-            "value": "Pro",
-            "context": "our apps and tools Create Artifacts Claude Design, Slides, Docs Pro For everyday work $17 Per month with annual subscription discou"
-          },
-          {
             "value": "plus",
             "context": "p front). $20 if billed monthly. Try Claude Everything in Free, plus: More usage than Free , every 5 hours and every week * Fable, p"
-          },
-          {
-            "value": "Max",
-            "context": "Projects More Claude models Claude in Chrome and Microsoft 365 Max For all-day work $100 Per month Try Claude Everything in Pro, p"
-          },
-          {
-            "value": "Ultra",
-            "context": "advanced Claude features Priority access at high traffic times Ultra For your longest tasks $200 Per month Try Claude Everything in"
           },
           {
             "value": "Premium",
@@ -408,11 +408,11 @@
       "sourceLabel": "Google AI Plans",
       "url": "https://gemini.google/us/subscriptions/?hl=en",
       "ok": true,
-      "fetchedAt": "2026-12-01T02:19:02.355Z",
+      "fetchedAt": "2026-12-02T10:57:21.305Z",
       "title": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more",
       "description": "Get access to the best of Google AI including Gemini 4 Neon, video generation, Deep Research, and much more. Choose the right plan for you.",
       "status": 200,
-      "byteLength": 310114,
+      "byteLength": 309507,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -449,19 +449,19 @@
         "planSignals": [
           {
             "value": "Pro",
-            "context": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more College students g"
+            "context": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more Skip to main conte"
           },
           {
             "value": "Ultra",
-            "context": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more College students get a fre"
-          },
-          {
-            "value": "free",
-            "context": "tra — get access to Gemini 4 Neon & more College students get a free Pro plan for one year. Learn more Close Skip to main content Fo"
+            "context": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more Skip to main content For S"
           },
           {
             "value": "Business",
-            "context": "ne year. Learn more Close Skip to main content For Students For Business Features Gemini Live Image Generation Video Generation Music Ge"
+            "context": "s to Gemini 4 Neon & more Skip to main content For Students For Business Features Gemini Live Image Generation Video Generation Music Ge"
+          },
+          {
+            "value": "Free",
+            "context": "Tube , and offers . See how Google handles data . United States Free Get everyday help from Google AI to tackle tasks at work, schoo"
           },
           {
             "value": "Plus",
@@ -495,11 +495,11 @@
       "sourceLabel": "Cursor Pricing",
       "url": "https://cursor.com/cn/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-01T02:19:02.356Z",
+      "fetchedAt": "2026-12-02T10:57:21.307Z",
       "title": "Pricing | Grok",
       "description": "Compare plans — Free, Plus, Premium, Super, Ultra, Teams, and Enterprise. One subscription. Access to everything.",
       "status": 200,
-      "byteLength": 218111,
+      "byteLength": 218798,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -576,7 +576,7 @@
           },
           {
             "value": "Enterprise",
-            "context": "cluded Not included Included Included Included Show all 36 rows Enterprise Need a custom plan? Talk to our sales team about custom rate li"
+            "context": "cluded Not included Included Included Included Show all 38 rows Enterprise Need a custom plan? Talk to our sales team about custom rate li"
           }
         ]
       }
@@ -590,7 +590,7 @@
       "sourceLabel": "DeepSeek API Pricing",
       "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-01T02:19:02.357Z",
+      "fetchedAt": "2026-12-02T10:57:21.308Z",
       "title": "模型 & 价格 | DeepSeek API Docs",
       "description": "下表所列模型价格以“百万 tokens”为单位。Token 是模型用来表示自然语言文本的最小单位，可以是一个词、一个数字或一个标点符号等。我们将根据模型输入和输出的总 token 数进行计量计费。",
       "status": 200,
@@ -705,11 +705,11 @@
       "sourceLabel": "Copilot Plans",
       "url": "https://github.com/features/copilot/plans",
       "ok": true,
-      "fetchedAt": "2026-12-01T02:19:02.358Z",
+      "fetchedAt": "2026-12-02T10:57:21.309Z",
       "title": "GitHub Copilot · Plans & pricing for every developer & team · GitHub · GitHub",
       "description": "See plans and pricing for GitHub Copilot. Accelerate your software development with our AI coding agent and agentic tools.",
       "status": 200,
-      "byteLength": 1064704,
+      "byteLength": 1064694,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -840,11 +840,11 @@
       "sourceLabel": "Copilot Billing",
       "url": "https://docs.github.com/copilot/reference/copilot-billing/models-and-pricing",
       "ok": true,
-      "fetchedAt": "2026-12-01T02:19:02.359Z",
+      "fetchedAt": "2026-12-02T10:57:21.310Z",
       "title": "GitHub Copilot 的模型和定价 - GitHub 文档",
       "description": "查看 GitHub Copilot 中可用模型的按词元定价方式以及各种计划的超额用量的参考价格。",
       "status": 200,
-      "byteLength": 695524,
+      "byteLength": 695186,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1011,7 +1011,7 @@
       "sourceLabel": "X Premium Help",
       "url": "https://help.x.com/en/using-x/x-premium",
       "ok": true,
-      "fetchedAt": "2026-12-01T02:19:02.360Z",
+      "fetchedAt": "2026-12-02T10:57:21.311Z",
       "title": "Just a moment...",
       "description": "",
       "status": 200,
@@ -1037,7 +1037,7 @@
       "sourceLabel": "Premium+ Pricing",
       "url": "https://help.x.com/en/premium-plus-price-update",
       "ok": true,
-      "fetchedAt": "2026-12-01T02:19:02.362Z",
+      "fetchedAt": "2026-12-02T10:57:21.312Z",
       "title": "Just a moment...",
       "description": "",
       "status": 200,
@@ -1067,7 +1067,7 @@
       "sourceLabel": "Pro Perks",
       "url": "https://www.perplexity.ai/properks/",
       "ok": false,
-      "fetchedAt": "2026-12-01T02:19:02.363Z",
+      "fetchedAt": "2026-12-02T10:57:21.313Z",
       "error": "HTTP 403 Forbidden"
     },
     {
@@ -1079,11 +1079,11 @@
       "sourceLabel": "Enterprise Pricing FAQ",
       "url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
       "ok": true,
-      "fetchedAt": "2026-12-01T02:19:02.363Z",
+      "fetchedAt": "2026-12-02T10:57:21.314Z",
       "title": "Enterprise pricing and billing: Frequently asked questions - Perplexity Help Center",
       "description": "Answers to common questions about Enterprise Pro and Enterprise Max pricing, invoices, and seat billing.",
       "status": 200,
-      "byteLength": 226648,
+      "byteLength": 226813,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1148,7 +1148,7 @@
           },
           {
             "value": "Business",
-            "context": "ty-pro-airtel-promo\"},{\"title\":\"Perplexity and American Express Business Experience and Offers\",\"href\":\"/help-center/en/articles/2026100"
+            "context": "ty-pro-airtel-promo\"},{\"title\":\"Perplexity and American Express Business Offers\",\"href\":\"/help-center/en/articles/20261002-perplexity-an"
           },
           {
             "value": "student",
@@ -1166,11 +1166,11 @@
       "sourceLabel": "Connectors Pricing",
       "url": "https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack",
       "ok": true,
-      "fetchedAt": "2026-12-01T02:19:02.364Z",
+      "fetchedAt": "2026-12-02T10:57:21.314Z",
       "title": "Using the Connector for Slack - Perplexity Help Center",
       "description": "Leverage Slack information for seamless collaboration and rich insights directly in Perplexity.",
       "status": 200,
-      "byteLength": 228813,
+      "byteLength": 228978,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1243,7 +1243,7 @@
           },
           {
             "value": "Business",
-            "context": "ty-pro-airtel-promo\"},{\"title\":\"Perplexity and American Express Business Experience and Offers\",\"href\":\"/help-center/en/articles/2026100"
+            "context": "ty-pro-airtel-promo\"},{\"title\":\"Perplexity and American Express Business Offers\",\"href\":\"/help-center/en/articles/20261002-perplexity-an"
           },
           {
             "value": "student",
