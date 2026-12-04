@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:05:44.539Z",
+  "generatedAt": "2026-12-04T20:55:32.689Z",
   "crawlPolicy": "Fetches public HTML only, preserves source URLs, and records extraction confidence for manual review before publishing.",
   "targets": 13,
   "results": [
@@ -12,11 +12,11 @@
       "sourceLabel": "ChatGPT Pricing",
       "url": "https://chatgpt.com/zh-Hans-CN/pricing/",
       "ok": true,
-      "fetchedAt": "2026-12-03T15:05:41.282Z",
+      "fetchedAt": "2026-12-04T20:55:26.206Z",
       "title": "套餐和价格 | ChatGPT",
       "description": "比较 ChatGPT Plus、Pro、Business 和 Enterprise 套餐及价格，了解月付和年付选项。",
       "status": 200,
-      "byteLength": 1258430,
+      "byteLength": 1257366,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -54,11 +54,11 @@
       "sourceLabel": "Codex Pricing",
       "url": "https://developers.openai.com/codex/pricing?codex-usage-limits=business&codex-pricing-plans=business-enterprise",
       "ok": true,
-      "fetchedAt": "2026-12-03T15:05:41.312Z",
+      "fetchedAt": "2026-12-04T20:55:26.227Z",
       "title": "Pricing | ChatGPT Learn",
       "description": "ChatGPT Work and Codex are included in your ChatGPT Free, Go, Plus, Pro, Business, Edu, or Enterprise plan",
       "status": 200,
-      "byteLength": 752428,
+      "byteLength": 753428,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -81,11 +81,11 @@
           },
           {
             "value": "$200",
-            "context": "From $100 /month Get Pro Everything in Plus and: Plans at $100, $200, or $500 USD per month Ultrafast mode access on Pro $500 Other"
+            "context": "From $100 /month Get Pro Everything in Plus and: Plans at $100, $200, or $500 USD per month Ultrafast (on eligible tiers) Other Chat"
           },
           {
             "value": "$500",
-            "context": "/month Get Pro Everything in Plus and: Plans at $100, $200, or $500 USD per month Ultrafast mode access on Pro $500 Other ChatGPT f"
+            "context": "/month Get Pro Everything in Plus and: Plans at $100, $200, or $500 USD per month Ultrafast (on eligible tiers) Other ChatGPT featu"
           },
           {
             "value": "$25",
@@ -137,31 +137,27 @@
           },
           {
             "value": "0.25 credits",
-            "context": "T-6 Sol 50 credits 5 credits 250 credits GPT-6 Luna 2.5 credits 0.25 credits 12.5 credits GPT-5.6 Sol 100 credits 10 credits 500 credits Day"
+            "context": "T-6 Sol 50 credits 5 credits 250 credits GPT-6 Luna 2.5 credits 0.25 credits 12.5 credits GPT-5.6 Sol 125 credits 12.5 credits 750 credits D"
           },
           {
             "value": "12.5 credits",
-            "context": "edits 5 credits 250 credits GPT-6 Luna 2.5 credits 0.25 credits 12.5 credits GPT-5.6 Sol 100 credits 10 credits 500 credits Daybreak Blue 10"
+            "context": "edits 5 credits 250 credits GPT-6 Luna 2.5 credits 0.25 credits 12.5 credits GPT-5.6 Sol 125 credits 12.5 credits 750 credits Daybreak Blue"
           },
           {
-            "value": "100 credits",
-            "context": "ts GPT-6 Luna 2.5 credits 0.25 credits 12.5 credits GPT-5.6 Sol 100 credits 10 credits 500 credits Daybreak Blue 100 credits 10 credits 500"
-          },
-          {
-            "value": "500 credits",
-            "context": "ts 0.25 credits 12.5 credits GPT-5.6 Sol 100 credits 10 credits 500 credits Daybreak Blue 100 credits 10 credits 500 credits Daybreak Red 3"
+            "value": "750 credits",
+            "context": "0.25 credits 12.5 credits GPT-5.6 Sol 125 credits 12.5 credits 750 credits Daybreak Blue 125 credits 12.5 credits 750 credits Daybreak Red"
           },
           {
             "value": "312.5 credits",
-            "context": "s Daybreak Blue 100 credits 10 credits 500 credits Daybreak Red 312.5 credits 31.25 credits 1875 credits GPT-5.6 Terra 50 credits 5 credits 3"
+            "context": "Daybreak Blue 125 credits 12.5 credits 750 credits Daybreak Red 312.5 credits 31.25 credits 1875 credits GPT-5.6 Terra 50 credits 5 credits 3"
           },
           {
             "value": "31.25 credits",
-            "context": "e 100 credits 10 credits 500 credits Daybreak Red 312.5 credits 31.25 credits 1875 credits GPT-5.6 Terra 50 credits 5 credits 300 credits GPT"
+            "context": "125 credits 12.5 credits 750 credits Daybreak Red 312.5 credits 31.25 credits 1875 credits GPT-5.6 Terra 50 credits 5 credits 300 credits GPT"
           },
           {
             "value": "1875 credits",
-            "context": "10 credits 500 credits Daybreak Red 312.5 credits 31.25 credits 1875 credits GPT-5.6 Terra 50 credits 5 credits 300 credits GPT-5.6 Luna 5 c"
+            "context": ".5 credits 750 credits Daybreak Red 312.5 credits 31.25 credits 1875 credits GPT-5.6 Terra 50 credits 5 credits 300 credits GPT-5.6 Luna 5 c"
           },
           {
             "value": "300 credits",
@@ -174,6 +170,10 @@
           {
             "value": "30 credits",
             "context": "redits 5 credits 300 credits GPT-5.6 Luna 5 credits 0.5 credits 30 credits GPT-6 Rosalind Research * 250 credits 25 credits 1,250 credits"
+          },
+          {
+            "value": "625 credits",
+            "context": ",250 credits GPT-5.5 Rosalind Research 125 credits 12.5 credits 625 credits GPT-5.5 Rosalind Discovery 125 credits 12.5 credits 625 credits"
           }
         ],
         "planSignals": [
@@ -229,11 +229,11 @@
       "sourceLabel": "Claude Pricing",
       "url": "https://claude.com/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-03T15:05:41.313Z",
+      "fetchedAt": "2026-12-04T20:55:26.228Z",
       "title": "Plans & pricing | Claude by Anthropic",
       "description": "Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.",
       "status": 200,
-      "byteLength": 1458415,
+      "byteLength": 1458671,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -408,34 +408,46 @@
       "sourceLabel": "Google AI Plans",
       "url": "https://gemini.google/us/subscriptions/?hl=en",
       "ok": true,
-      "fetchedAt": "2026-12-03T15:05:41.314Z",
+      "fetchedAt": "2026-12-04T20:55:26.229Z",
       "title": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more",
       "description": "Get access to the best of Google AI including Gemini 4 Neon, video generation, Deep Research, and much more. Choose the right plan for you.",
       "status": 200,
-      "byteLength": 309222,
+      "byteLength": 369465,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
         "priceSignals": [
           {
             "value": "$0",
-            "context": "ay help from Google AI to tackle tasks at work, school or home. $0 / month with a Google Account Get started Gemini app Your perso"
+            "context": "tes Free Try Gemini for everyday questions, writing, and ideas. $0 per month with a Google Account Get started Includes: Access to"
           },
           {
             "value": "$4.99",
-            "context": "nd powerful features to boost your productivity and creativity. $4.99 / month Get 2x higher usage access than Free Get started Everyt"
+            "context": "ssential tools to boost productivity and more access to Gemini. $4.99 per month Get started Everything in Free and: More access to Ge"
           },
           {
             "value": "$19.99",
-            "context": "nd powerful features to boost your productivity and creativity. $19.99 / month Get 4x higher usage access than Free Get started Everyt"
+            "context": "ith expanded access to Gemini and bundled Google subscriptions. $19.99 per month Get started Everything in Plus and: Expanded access t"
           },
           {
             "value": "$99.99",
-            "context": "s to the best of Google AI and exclusive features. Starting at: $99.99 / month $99.99 / month: 5x higher usage limits vs. AI Pro $199."
+            "context": "evel of access to the best of Google AI and exclusive features. $99.99 per month $199.99 per month 5x 20x Get started Everything in Pr"
           },
           {
             "value": "$199.99",
-            "context": "99.99 / month $99.99 / month: 5x higher usage limits vs. AI Pro $199.99 / month: 20x higher usage limits vs. AI Pro Get started Everyth"
+            "context": "the best of Google AI and exclusive features. $99.99 per month $199.99 per month 5x 20x Get started Everything in Pro and: 5x higher u"
+          },
+          {
+            "value": "$10",
+            "context": "r Highest Google Developer Program premium Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits Creati"
+          },
+          {
+            "value": "$40",
+            "context": "eloper Program premium Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits Creativity Hide Show Googl"
+          },
+          {
+            "value": "$100",
+            "context": "um Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits Creativity Hide Show Google Flow 14 Usage Limit"
           },
           {
             "value": "$14",
@@ -461,23 +473,23 @@
           },
           {
             "value": "Free",
-            "context": "Tube , and offers . See how Google handles data . United States Free Get everyday help from Google AI to tackle tasks at work, schoo"
+            "context": "hat is right for you. Personal Business Developer United States Free Try Gemini for everyday questions, writing, and ideas. $0 per m"
           },
           {
             "value": "Plus",
-            "context": "s Gmail, Drive, and Photos Includes Gemini 4 Hydrogen Google AI Plus Get more access to new and powerful features to boost your prod"
-          },
-          {
-            "value": "Flash",
-            "context": "create cinematic scenes and stories with access to Gemini Omni Flash and custom tool creation. Google Search 3 More access to Nano B"
-          },
-          {
-            "value": "agent",
-            "context": "capabilities, and more. Google Antigravity Entry rate limits to agent model in Google Antigravity, our agentic development platform G"
+            "context": "ted Includes: Access to Gemini 15 GB of cloud storage Google AI Plus Unlock essential tools to boost productivity and more access to"
           },
           {
             "value": "Premium",
-            "context": "ids, and more Access Gemini directly in Google apps Google Home Premium (Standard plan) 5 30 days of event history and Gemini features"
+            "context": "es, and more Expanded rate limits in Google Antigravity YouTube Premium Lite individual plan included 2 5 TB of cloud storage See more"
+          },
+          {
+            "value": "Flash",
+            "context": "More Expanded Higher Highest Video generation model access Omni Flash Omni Flash Omni Flash Omni Flash Create music with Lyria 3.5 Li"
+          },
+          {
+            "value": "Agent",
+            "context": "r Highest Developer & Coding Tools Hide Show Google Antigravity Agent requests Limited Limited Expanded Higher Highest Access to Gemi"
           },
           {
             "value": "Enterprise",
@@ -495,7 +507,7 @@
       "sourceLabel": "Cursor Pricing",
       "url": "https://cursor.com/cn/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-03T15:05:41.315Z",
+      "fetchedAt": "2026-12-04T20:55:26.229Z",
       "title": "Pricing | Grok",
       "description": "Compare plans — Free, Plus, Premium, Super, Ultra, Teams, and Enterprise. One subscription. Access to everything.",
       "status": 200,
@@ -590,7 +602,7 @@
       "sourceLabel": "DeepSeek API Pricing",
       "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-03T15:05:41.316Z",
+      "fetchedAt": "2026-12-04T20:55:26.230Z",
       "title": "模型 & 价格 | DeepSeek API Docs",
       "description": "下表所列模型价格以“百万 tokens”为单位。Token 是模型用来表示自然语言文本的最小单位，可以是一个词、一个数字或一个标点符号等。我们将根据模型输入和输出的总 token 数进行计量计费。",
       "status": 200,
@@ -705,11 +717,11 @@
       "sourceLabel": "Copilot Plans",
       "url": "https://github.com/features/copilot/plans",
       "ok": true,
-      "fetchedAt": "2026-12-03T15:05:41.317Z",
+      "fetchedAt": "2026-12-04T20:55:26.231Z",
       "title": "GitHub Copilot · Plans & pricing for every developer & team · GitHub · GitHub",
       "description": "See plans and pricing for GitHub Copilot. Accelerate your software development with our AI coding agent and agentic tools.",
       "status": 200,
-      "byteLength": 1064724,
+      "byteLength": 1064789,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -840,11 +852,11 @@
       "sourceLabel": "Copilot Billing",
       "url": "https://docs.github.com/copilot/reference/copilot-billing/models-and-pricing",
       "ok": true,
-      "fetchedAt": "2026-12-03T15:05:41.317Z",
+      "fetchedAt": "2026-12-04T20:55:26.231Z",
       "title": "GitHub Copilot 的模型和定价 - GitHub 文档",
       "description": "查看 GitHub Copilot 中可用模型的按词元定价方式以及各种计划的超额用量的参考价格。",
       "status": 200,
-      "byteLength": 690361,
+      "byteLength": 691903,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1011,11 +1023,11 @@
       "sourceLabel": "X Premium Help",
       "url": "https://help.x.com/en/using-x/x-premium",
       "ok": true,
-      "fetchedAt": "2026-12-03T15:05:41.318Z",
+      "fetchedAt": "2026-12-04T20:55:26.232Z",
       "title": "Just a moment...",
       "description": "",
       "status": 200,
-      "byteLength": 326,
+      "byteLength": 593,
       "fetchMode": "jina_markdown",
       "extraction": {
         "confidence": "review",
@@ -1023,7 +1035,7 @@
         "planSignals": [
           {
             "value": "premium",
-            "context": "le: Just a moment... URL Source: http://help.x.com/en/using-x/x-premium Final URL: https://help.x.com/en/using-x/x-premium Warning: Tar"
+            "context": "le: Just a moment... URL Source: http://help.x.com/en/using-x/x-premium Final URL: https://help.x.com/en/using-x/x-premium Warning: Thi"
           }
         ]
       }
@@ -1037,7 +1049,7 @@
       "sourceLabel": "Premium+ Pricing",
       "url": "https://help.x.com/en/premium-plus-price-update",
       "ok": true,
-      "fetchedAt": "2026-12-03T15:05:41.319Z",
+      "fetchedAt": "2026-12-04T20:55:26.233Z",
       "title": "Just a moment...",
       "description": "",
       "status": 200,
@@ -1067,16 +1079,78 @@
       "sourceLabel": "Pro Perks",
       "url": "https://www.perplexity.ai/properks/",
       "ok": true,
-      "fetchedAt": "2026-12-03T15:05:41.320Z",
-      "title": "Just a moment...",
+      "fetchedAt": "2026-12-04T20:55:26.233Z",
+      "title": "Perplexity Pro",
       "description": "",
       "status": 200,
-      "byteLength": 520,
+      "byteLength": 11815,
       "fetchMode": "jina_markdown",
       "extraction": {
-        "confidence": "low",
-        "priceSignals": [],
-        "planSignals": []
+        "confidence": "review",
+        "priceSignals": [
+          {
+            "value": "$40",
+            "context": "arch, premium data, and the top AI models. ## Choose your plan +$40 bonus Computer credits LIMITED TIME Popular Advanced answers an"
+          },
+          {
+            "value": "$17",
+            "context": "credits LIMITED TIME Popular Advanced answers and top AI models $17 /month when billed annually Everything in Free and: * Expanded"
+          },
+          {
+            "value": "$350",
+            "context": "reate polished documents & apps * More usage limits and memory +$350 bonus Computer credits LIMITED TIME Maximum usage and top perfo"
+          },
+          {
+            "value": "$167",
+            "context": "Computer credits LIMITED TIME Maximum usage and top performance $167 /month when billed annually Everything in Pro and: * Maximum Co"
+          },
+          {
+            "value": "$18.7",
+            "context": "in 2025? AI-native infrastructure leads 2025 SaaS funding with $18.7B raised across 340 deals, a 72% YoY increase. ![Image 8](https:"
+          },
+          {
+            "value": "$28",
+            "context": "l SaaS for healthcare and fintech saw median deal sizes rise to $28M, up from $19M in 2024. ![Image 10](https://www.perplexity.ai/s"
+          },
+          {
+            "value": "$19",
+            "context": "lthcare and fintech saw median deal sizes rise to $28M, up from $19M in 2024. ![Image 10](https://www.perplexity.ai/static/images/d"
+          },
+          {
+            "value": "$9.2",
+            "context": "/statista-avatar.svg)Statista Developer tooling ranked third at $9.2B in total funding. crunchbase Late-stage valuations in AI SaaS"
+          },
+          {
+            "value": "$10",
+            "context": "hree closest competitors' latest earnings. Which DTC brands hit $10M+ revenue in their first year? What's Shopify's market share vs"
+          },
+          {
+            "value": "$400",
+            "context": "ulate an attic? What's the best robot vacuum for pet hair under $400? Should I pay off my student loans or invest the extra? What do"
+          }
+        ],
+        "planSignals": [
+          {
+            "value": "Pro",
+            "context": "Title: Perplexity Pro URL Source: http://www.perplexity.ai/properks/ Final URL: https"
+          },
+          {
+            "value": "premium",
+            "context": "wer your deep work with Perplexity Computer, reliable research, premium data, and the top AI models. ## Choose your plan +$40 bonus Com"
+          },
+          {
+            "value": "Free",
+            "context": "and top AI models $17 /month when billed annually Everything in Free and: * Expanded Computer access * Deep research * Access to top"
+          },
+          {
+            "value": "business",
+            "context": "ings? What are the steps I need to take in order to start a new business How do I save on my taxes What's the most cost-effective way to"
+          },
+          {
+            "value": "student",
+            "context": "best robot vacuum for pet hair under $400? Should I pay off my student loans or invest the extra? What does the research say about mag"
+          }
+        ]
       }
     },
     {
@@ -1088,7 +1162,7 @@
       "sourceLabel": "Enterprise Pricing FAQ",
       "url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
       "ok": true,
-      "fetchedAt": "2026-12-03T15:05:41.321Z",
+      "fetchedAt": "2026-12-04T20:55:26.234Z",
       "title": "Enterprise pricing and billing: Frequently asked questions - Perplexity Help Center",
       "description": "Answers to common questions about Enterprise Pro and Enterprise Max pricing, invoices, and seat billing.",
       "status": 200,
@@ -1175,7 +1249,7 @@
       "sourceLabel": "Connectors Pricing",
       "url": "https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack",
       "ok": true,
-      "fetchedAt": "2026-12-03T15:05:41.321Z",
+      "fetchedAt": "2026-12-04T20:55:26.234Z",
       "title": "Using the Connector for Slack - Perplexity Help Center",
       "description": "Leverage Slack information for seamless collaboration and rich insights directly in Perplexity.",
       "status": 200,
