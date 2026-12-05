@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:55:32.689Z",
+  "generatedAt": "2026-12-05T20:35:38.804Z",
   "crawlPolicy": "Fetches public HTML only, preserves source URLs, and records extraction confidence for manual review before publishing.",
   "targets": 13,
   "results": [
@@ -12,11 +12,11 @@
       "sourceLabel": "ChatGPT Pricing",
       "url": "https://chatgpt.com/zh-Hans-CN/pricing/",
       "ok": true,
-      "fetchedAt": "2026-12-04T20:55:26.206Z",
+      "fetchedAt": "2026-12-05T20:35:33.858Z",
       "title": "套餐和价格 | ChatGPT",
       "description": "比较 ChatGPT Plus、Pro、Business 和 Enterprise 套餐及价格，了解月付和年付选项。",
       "status": 200,
-      "byteLength": 1257366,
+      "byteLength": 1253462,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -54,11 +54,11 @@
       "sourceLabel": "Codex Pricing",
       "url": "https://developers.openai.com/codex/pricing?codex-usage-limits=business&codex-pricing-plans=business-enterprise",
       "ok": true,
-      "fetchedAt": "2026-12-04T20:55:26.227Z",
+      "fetchedAt": "2026-12-05T20:35:33.891Z",
       "title": "Pricing | ChatGPT Learn",
       "description": "ChatGPT Work and Codex are included in your ChatGPT Free, Go, Plus, Pro, Business, Edu, or Enterprise plan",
       "status": 200,
-      "byteLength": 753428,
+      "byteLength": 751603,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -229,7 +229,7 @@
       "sourceLabel": "Claude Pricing",
       "url": "https://claude.com/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-04T20:55:26.228Z",
+      "fetchedAt": "2026-12-05T20:35:33.893Z",
       "title": "Plans & pricing | Claude by Anthropic",
       "description": "Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.",
       "status": 200,
@@ -408,11 +408,11 @@
       "sourceLabel": "Google AI Plans",
       "url": "https://gemini.google/us/subscriptions/?hl=en",
       "ok": true,
-      "fetchedAt": "2026-12-04T20:55:26.229Z",
+      "fetchedAt": "2026-12-05T20:35:33.895Z",
       "title": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more",
       "description": "Get access to the best of Google AI including Gemini 4 Neon, video generation, Deep Research, and much more. Choose the right plan for you.",
       "status": 200,
-      "byteLength": 369465,
+      "byteLength": 355342,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -472,8 +472,12 @@
             "context": "s to Gemini 4 Neon & more Skip to main content For Students For Business Features Gemini Live Image Generation Video Generation Music Ge"
           },
           {
+            "value": "Team",
+            "context": "e out of Gemini Choose a plan that is right for you. Individual Team & organization United States Free Try Gemini for everyday quest"
+          },
+          {
             "value": "Free",
-            "context": "hat is right for you. Personal Business Developer United States Free Try Gemini for everyday questions, writing, and ideas. $0 per m"
+            "context": "is right for you. Individual Team & organization United States Free Try Gemini for everyday questions, writing, and ideas. $0 per m"
           },
           {
             "value": "Plus",
@@ -507,7 +511,7 @@
       "sourceLabel": "Cursor Pricing",
       "url": "https://cursor.com/cn/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-04T20:55:26.229Z",
+      "fetchedAt": "2026-12-05T20:35:33.895Z",
       "title": "Pricing | Grok",
       "description": "Compare plans — Free, Plus, Premium, Super, Ultra, Teams, and Enterprise. One subscription. Access to everything.",
       "status": 200,
@@ -602,7 +606,7 @@
       "sourceLabel": "DeepSeek API Pricing",
       "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-04T20:55:26.230Z",
+      "fetchedAt": "2026-12-05T20:35:33.897Z",
       "title": "模型 & 价格 | DeepSeek API Docs",
       "description": "下表所列模型价格以“百万 tokens”为单位。Token 是模型用来表示自然语言文本的最小单位，可以是一个词、一个数字或一个标点符号等。我们将根据模型输入和输出的总 token 数进行计量计费。",
       "status": 200,
@@ -717,11 +721,11 @@
       "sourceLabel": "Copilot Plans",
       "url": "https://github.com/features/copilot/plans",
       "ok": true,
-      "fetchedAt": "2026-12-04T20:55:26.231Z",
+      "fetchedAt": "2026-12-05T20:35:33.897Z",
       "title": "GitHub Copilot · Plans & pricing for every developer & team · GitHub · GitHub",
       "description": "See plans and pricing for GitHub Copilot. Accelerate your software development with our AI coding agent and agentic tools.",
       "status": 200,
-      "byteLength": 1064789,
+      "byteLength": 1064893,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -852,7 +856,7 @@
       "sourceLabel": "Copilot Billing",
       "url": "https://docs.github.com/copilot/reference/copilot-billing/models-and-pricing",
       "ok": true,
-      "fetchedAt": "2026-12-04T20:55:26.231Z",
+      "fetchedAt": "2026-12-05T20:35:33.898Z",
       "title": "GitHub Copilot 的模型和定价 - GitHub 文档",
       "description": "查看 GitHub Copilot 中可用模型的按词元定价方式以及各种计划的超额用量的参考价格。",
       "status": 200,
@@ -1023,11 +1027,11 @@
       "sourceLabel": "X Premium Help",
       "url": "https://help.x.com/en/using-x/x-premium",
       "ok": true,
-      "fetchedAt": "2026-12-04T20:55:26.232Z",
+      "fetchedAt": "2026-12-05T20:35:33.899Z",
       "title": "Just a moment...",
       "description": "",
       "status": 200,
-      "byteLength": 593,
+      "byteLength": 326,
       "fetchMode": "jina_markdown",
       "extraction": {
         "confidence": "review",
@@ -1035,7 +1039,7 @@
         "planSignals": [
           {
             "value": "premium",
-            "context": "le: Just a moment... URL Source: http://help.x.com/en/using-x/x-premium Final URL: https://help.x.com/en/using-x/x-premium Warning: Thi"
+            "context": "le: Just a moment... URL Source: http://help.x.com/en/using-x/x-premium Final URL: https://help.x.com/en/using-x/x-premium Warning: Tar"
           }
         ]
       }
@@ -1049,11 +1053,11 @@
       "sourceLabel": "Premium+ Pricing",
       "url": "https://help.x.com/en/premium-plus-price-update",
       "ok": true,
-      "fetchedAt": "2026-12-04T20:55:26.233Z",
+      "fetchedAt": "2026-12-05T20:35:33.901Z",
       "title": "Just a moment...",
       "description": "",
       "status": 200,
-      "byteLength": 342,
+      "byteLength": 523,
       "fetchMode": "jina_markdown",
       "extraction": {
         "confidence": "review",
@@ -1079,78 +1083,16 @@
       "sourceLabel": "Pro Perks",
       "url": "https://www.perplexity.ai/properks/",
       "ok": true,
-      "fetchedAt": "2026-12-04T20:55:26.233Z",
-      "title": "Perplexity Pro",
+      "fetchedAt": "2026-12-05T20:35:33.902Z",
+      "title": "Just a moment...",
       "description": "",
       "status": 200,
-      "byteLength": 11815,
+      "byteLength": 520,
       "fetchMode": "jina_markdown",
       "extraction": {
-        "confidence": "review",
-        "priceSignals": [
-          {
-            "value": "$40",
-            "context": "arch, premium data, and the top AI models. ## Choose your plan +$40 bonus Computer credits LIMITED TIME Popular Advanced answers an"
-          },
-          {
-            "value": "$17",
-            "context": "credits LIMITED TIME Popular Advanced answers and top AI models $17 /month when billed annually Everything in Free and: * Expanded"
-          },
-          {
-            "value": "$350",
-            "context": "reate polished documents & apps * More usage limits and memory +$350 bonus Computer credits LIMITED TIME Maximum usage and top perfo"
-          },
-          {
-            "value": "$167",
-            "context": "Computer credits LIMITED TIME Maximum usage and top performance $167 /month when billed annually Everything in Pro and: * Maximum Co"
-          },
-          {
-            "value": "$18.7",
-            "context": "in 2025? AI-native infrastructure leads 2025 SaaS funding with $18.7B raised across 340 deals, a 72% YoY increase. ![Image 8](https:"
-          },
-          {
-            "value": "$28",
-            "context": "l SaaS for healthcare and fintech saw median deal sizes rise to $28M, up from $19M in 2024. ![Image 10](https://www.perplexity.ai/s"
-          },
-          {
-            "value": "$19",
-            "context": "lthcare and fintech saw median deal sizes rise to $28M, up from $19M in 2024. ![Image 10](https://www.perplexity.ai/static/images/d"
-          },
-          {
-            "value": "$9.2",
-            "context": "/statista-avatar.svg)Statista Developer tooling ranked third at $9.2B in total funding. crunchbase Late-stage valuations in AI SaaS"
-          },
-          {
-            "value": "$10",
-            "context": "hree closest competitors' latest earnings. Which DTC brands hit $10M+ revenue in their first year? What's Shopify's market share vs"
-          },
-          {
-            "value": "$400",
-            "context": "ulate an attic? What's the best robot vacuum for pet hair under $400? Should I pay off my student loans or invest the extra? What do"
-          }
-        ],
-        "planSignals": [
-          {
-            "value": "Pro",
-            "context": "Title: Perplexity Pro URL Source: http://www.perplexity.ai/properks/ Final URL: https"
-          },
-          {
-            "value": "premium",
-            "context": "wer your deep work with Perplexity Computer, reliable research, premium data, and the top AI models. ## Choose your plan +$40 bonus Com"
-          },
-          {
-            "value": "Free",
-            "context": "and top AI models $17 /month when billed annually Everything in Free and: * Expanded Computer access * Deep research * Access to top"
-          },
-          {
-            "value": "business",
-            "context": "ings? What are the steps I need to take in order to start a new business How do I save on my taxes What's the most cost-effective way to"
-          },
-          {
-            "value": "student",
-            "context": "best robot vacuum for pet hair under $400? Should I pay off my student loans or invest the extra? What does the research say about mag"
-          }
-        ]
+        "confidence": "low",
+        "priceSignals": [],
+        "planSignals": []
       }
     },
     {
@@ -1162,11 +1104,11 @@
       "sourceLabel": "Enterprise Pricing FAQ",
       "url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
       "ok": true,
-      "fetchedAt": "2026-12-04T20:55:26.234Z",
+      "fetchedAt": "2026-12-05T20:35:33.902Z",
       "title": "Enterprise pricing and billing: Frequently asked questions - Perplexity Help Center",
       "description": "Answers to common questions about Enterprise Pro and Enterprise Max pricing, invoices, and seat billing.",
       "status": 200,
-      "byteLength": 227029,
+      "byteLength": 227033,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1227,7 +1169,7 @@
           },
           {
             "value": "starter",
-            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"starter-pricing\",\"enabled\":true,\"variant\":{\"name\":\"control\",\"enabled\":t"
+            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"starter-pricing\",\"enabled\":true,\"variant\":{\"name\":\"treatment\",\"enabled\""
           },
           {
             "value": "Business",
@@ -1249,11 +1191,11 @@
       "sourceLabel": "Connectors Pricing",
       "url": "https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack",
       "ok": true,
-      "fetchedAt": "2026-12-04T20:55:26.234Z",
+      "fetchedAt": "2026-12-05T20:35:33.903Z",
       "title": "Using the Connector for Slack - Perplexity Help Center",
       "description": "Leverage Slack information for seamless collaboration and rich insights directly in Perplexity.",
       "status": 200,
-      "byteLength": 229427,
+      "byteLength": 229431,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1318,7 +1260,7 @@
           },
           {
             "value": "starter",
-            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"starter-pricing\",\"enabled\":true,\"variant\":{\"name\":\"control\",\"enabled\":t"
+            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"starter-pricing\",\"enabled\":true,\"variant\":{\"name\":\"treatment\",\"enabled\""
           },
           {
             "value": "Education",
