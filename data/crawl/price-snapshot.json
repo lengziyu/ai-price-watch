@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:36:34.827Z",
+  "generatedAt": "2026-12-10T03:11:41.220Z",
   "crawlPolicy": "Fetches public HTML only, preserves source URLs, and records extraction confidence for manual review before publishing.",
   "targets": 13,
   "results": [
@@ -12,11 +12,11 @@
       "sourceLabel": "ChatGPT Pricing",
       "url": "https://chatgpt.com/zh-Hans-CN/pricing/",
       "ok": true,
-      "fetchedAt": "2026-12-08T23:36:31.240Z",
+      "fetchedAt": "2026-12-10T03:11:39.384Z",
       "title": "套餐和价格 | ChatGPT",
       "description": "比较 ChatGPT Plus、Pro、Business 和 Enterprise 套餐及价格，了解月付和年付选项。",
       "status": 200,
-      "byteLength": 1257166,
+      "byteLength": 1257615,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -54,11 +54,11 @@
       "sourceLabel": "Codex Pricing",
       "url": "https://developers.openai.com/codex/pricing?codex-usage-limits=business&codex-pricing-plans=business-enterprise",
       "ok": true,
-      "fetchedAt": "2026-12-08T23:36:31.276Z",
+      "fetchedAt": "2026-12-10T03:11:39.414Z",
       "title": "Pricing | ChatGPT Learn",
       "description": "ChatGPT Work and Codex are included in your ChatGPT Free, Go, Plus, Pro, Business, Edu, or Enterprise plan",
       "status": 200,
-      "byteLength": 751790,
+      "byteLength": 752378,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -229,11 +229,11 @@
       "sourceLabel": "Claude Pricing",
       "url": "https://claude.com/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-08T23:36:31.278Z",
+      "fetchedAt": "2026-12-10T03:11:39.416Z",
       "title": "Plans & pricing | Claude by Anthropic",
       "description": "Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.",
       "status": 200,
-      "byteLength": 1482271,
+      "byteLength": 1483285,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -408,11 +408,11 @@
       "sourceLabel": "Google AI Plans",
       "url": "https://gemini.google/us/subscriptions/?hl=en",
       "ok": true,
-      "fetchedAt": "2026-12-08T23:36:31.281Z",
+      "fetchedAt": "2026-12-10T03:11:39.416Z",
       "title": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more",
       "description": "Get access to the best of Google AI including Gemini 4 Neon, video generation, Deep Research, and much more. Choose the right plan for you.",
       "status": 200,
-      "byteLength": 355373,
+      "byteLength": 359513,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -447,15 +447,27 @@
           },
           {
             "value": "$100",
-            "context": "um Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits Creativity Hide Show Google Flow 14 Usage Limit"
+            "context": "um Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits Creativity Hide Show Google Flow 15 Usage Limit"
           },
           {
-            "value": "$14",
-            "context": "e productivity suite with business-grade security. Starting at: $14 USD per seat per month Start a trial Chat with Gemini Brainstor"
+            "value": "$20",
+            "context": ". United States Team For teams and small businesses Starting at $20 Standard USD per seat per month, billed annually. $25 if billed"
+          },
+          {
+            "value": "$25",
+            "context": "arting at $20 Standard USD per seat per month, billed annually. $25 if billed monthly. Starting at $100 Premium 5x more usage USD p"
+          },
+          {
+            "value": "$125",
+            "context": "Premium 5x more usage USD per seat per month, billed annually. $125 if billed monthly. Coming soon. Start Team Standard trial Deleg"
           },
           {
             "value": "$30",
-            "context": "s Microsoft 365 with enterprise-grade IT controls. Starting at: $30 USD per seat per month Contact sales Start a trial Higher usage"
+            "context": "izations that need more rigorous enterprise control Starting at $30 Enterprise USD per seat per month, billed annually. $35 if bill"
+          },
+          {
+            "value": "$35",
+            "context": "ting at $30 Enterprise USD per seat per month, billed annually. $35 if billed monthly. Contact sales Everything in Team, and: Poole"
           }
         ],
         "planSignals": [
@@ -473,11 +485,11 @@
           },
           {
             "value": "Team",
-            "context": "e out of Gemini Choose a plan that is right for you. Individual Team & organization United States Free Try Gemini for everyday quest"
+            "context": "e out of Gemini Choose a plan that is right for you. Individual Team & organization United States United States Free Try Gemini for"
           },
           {
             "value": "Free",
-            "context": "is right for you. Individual Team & organization United States Free Try Gemini for everyday questions, writing, and ideas. $0 per m"
+            "context": "you. Individual Team & organization United States United States Free Try Gemini for everyday questions, writing, and ideas. $0 per m"
           },
           {
             "value": "Plus",
@@ -497,7 +509,7 @@
           },
           {
             "value": "Enterprise",
-            "context": "00 seats For Microsoft 365 users and large organizations Gemini Enterprise Add Gemini to your existing productivity suite such as Microsof"
+            "context": "ng or ads with built-in security and governance Up to 200 seats Enterprise For large organizations that need more rigorous enterprise cont"
           }
         ]
       }
@@ -511,11 +523,11 @@
       "sourceLabel": "Cursor Pricing",
       "url": "https://cursor.com/cn/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-08T23:36:31.282Z",
+      "fetchedAt": "2026-12-10T03:11:39.418Z",
       "title": "Pricing | Grok",
       "description": "Compare plans — Free, Plus, Premium, Super, Ultra, Teams, and Enterprise. One subscription. Access to everything.",
       "status": 200,
-      "byteLength": 219664,
+      "byteLength": 215575,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -592,7 +604,7 @@
           },
           {
             "value": "Enterprise",
-            "context": "cluded Not included Included Included Included Show all 38 rows Enterprise Need a custom plan? Talk to our sales team about custom rate li"
+            "context": "cluded Not included Included Included Included Show all 38 rows Enterprise Need a custom plan? Contact Sales Talk to our sales team about"
           }
         ]
       }
@@ -606,7 +618,7 @@
       "sourceLabel": "DeepSeek API Pricing",
       "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-08T23:36:31.283Z",
+      "fetchedAt": "2026-12-10T03:11:39.419Z",
       "title": "模型 & 价格 | DeepSeek API Docs",
       "description": "下表所列模型价格以“百万 tokens”为单位。Token 是模型用来表示自然语言文本的最小单位，可以是一个词、一个数字或一个标点符号等。我们将根据模型输入和输出的总 token 数进行计量计费。",
       "status": 200,
@@ -721,11 +733,11 @@
       "sourceLabel": "Copilot Plans",
       "url": "https://github.com/features/copilot/plans",
       "ok": true,
-      "fetchedAt": "2026-12-08T23:36:31.284Z",
+      "fetchedAt": "2026-12-10T03:11:39.419Z",
       "title": "GitHub Copilot · Plans & pricing for every developer & team · GitHub · GitHub",
       "description": "See plans and pricing for GitHub Copilot. Accelerate your software development with our AI coding agent and agentic tools.",
       "status": 200,
-      "byteLength": 1064917,
+      "byteLength": 1065437,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -856,11 +868,11 @@
       "sourceLabel": "Copilot Billing",
       "url": "https://docs.github.com/copilot/reference/copilot-billing/models-and-pricing",
       "ok": true,
-      "fetchedAt": "2026-12-08T23:36:31.284Z",
+      "fetchedAt": "2026-12-10T03:11:39.420Z",
       "title": "GitHub Copilot 的模型和定价 - GitHub 文档",
       "description": "查看 GitHub Copilot 中可用模型的按词元定价方式以及各种计划的超额用量的参考价格。",
       "status": 200,
-      "byteLength": 702217,
+      "byteLength": 703100,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1000,6 +1012,10 @@
             "context": "dits 使用情况 管理公司支出 管理帐户 开始使用Copilot计划 查看和更改 Copilot 计划 禁用 Copilot Free 管理策略 管理 Copilot 组织管理 管理计划 订阅 取消 管理访问 授予访问权限 管理访问权限请求 撤销访问权限 管理网"
           },
           {
+            "value": "team",
+            "context": "ew 管理GitHub应用访问权限 配置代理运行器 准备自定义代理 管理默认模型 Configure organization team plugins 审查活动 查看用户活动数据 启用自定义模型 为企业管理 管理计划 订阅 取消计划 升级计划 降级订阅 管理访问"
+          },
+          {
             "value": "Pro",
             "context": "型定价的工作原理 定价表 代码补全 Copilot code review 的定价方式与使用成本注意事项 年度 Copilot Pro 和 Copilot Pro+ 订阅者的模型乘数 Footnotes 模型定价的工作原理 使用 Copilot时，交互使用令牌："
           },
@@ -1027,11 +1043,11 @@
       "sourceLabel": "X Premium Help",
       "url": "https://help.x.com/en/using-x/x-premium",
       "ok": true,
-      "fetchedAt": "2026-12-08T23:36:31.285Z",
+      "fetchedAt": "2026-12-10T03:11:39.421Z",
       "title": "Just a moment...",
       "description": "",
       "status": 200,
-      "byteLength": 507,
+      "byteLength": 326,
       "fetchMode": "jina_markdown",
       "extraction": {
         "confidence": "review",
@@ -1039,7 +1055,7 @@
         "planSignals": [
           {
             "value": "premium",
-            "context": "le: Just a moment... URL Source: http://help.x.com/en/using-x/x-premium Final URL: https://help.x.com/en/using-x/x-premium Warning: Thi"
+            "context": "le: Just a moment... URL Source: http://help.x.com/en/using-x/x-premium Final URL: https://help.x.com/en/using-x/x-premium Warning: Tar"
           }
         ]
       }
@@ -1053,7 +1069,7 @@
       "sourceLabel": "Premium+ Pricing",
       "url": "https://help.x.com/en/premium-plus-price-update",
       "ok": true,
-      "fetchedAt": "2026-12-08T23:36:31.287Z",
+      "fetchedAt": "2026-12-10T03:11:39.422Z",
       "title": "Just a moment...",
       "description": "",
       "status": 200,
@@ -1082,80 +1098,9 @@
       "surface": "membership-rates",
       "sourceLabel": "Pro Perks",
       "url": "https://www.perplexity.ai/properks/",
-      "ok": true,
-      "fetchedAt": "2026-12-08T23:36:31.288Z",
-      "title": "Perplexity Pro",
-      "description": "",
-      "status": 200,
-      "byteLength": 11794,
-      "fetchMode": "jina_markdown",
-      "extraction": {
-        "confidence": "review",
-        "priceSignals": [
-          {
-            "value": "$40",
-            "context": "arch, premium data, and the top AI models. ## Choose your plan +$40 bonus Computer credits LIMITED TIME Popular Advanced answers an"
-          },
-          {
-            "value": "$17",
-            "context": "credits LIMITED TIME Popular Advanced answers and top AI models $17 /month when billed annually Everything in Free and: * Expanded"
-          },
-          {
-            "value": "$350",
-            "context": "reate polished documents & apps * More usage limits and memory +$350 bonus Computer credits LIMITED TIME Maximum usage and top perfo"
-          },
-          {
-            "value": "$167",
-            "context": "Computer credits LIMITED TIME Maximum usage and top performance $167 /month when billed annually Everything in Pro and: * Maximum Co"
-          },
-          {
-            "value": "$18.7",
-            "context": "in 2025? AI-native infrastructure leads 2025 SaaS funding with $18.7B raised across 340 deals, a 72% YoY increase. ![Image 8](https:"
-          },
-          {
-            "value": "$28",
-            "context": "l SaaS for healthcare and fintech saw median deal sizes rise to $28M, up from $19M in 2024. ![Image 10](https://www.perplexity.ai/s"
-          },
-          {
-            "value": "$19",
-            "context": "lthcare and fintech saw median deal sizes rise to $28M, up from $19M in 2024. ![Image 10](https://www.perplexity.ai/static/images/d"
-          },
-          {
-            "value": "$9.2",
-            "context": "/statista-avatar.svg)Statista Developer tooling ranked third at $9.2B in total funding. crunchbase Late-stage valuations in AI SaaS"
-          },
-          {
-            "value": "$10",
-            "context": "hree closest competitors' latest earnings. Which DTC brands hit $10M+ revenue in their first year? What's Shopify's market share vs"
-          },
-          {
-            "value": "$400",
-            "context": "ulate an attic? What's the best robot vacuum for pet hair under $400? Should I pay off my student loans or invest the extra? What do"
-          }
-        ],
-        "planSignals": [
-          {
-            "value": "Pro",
-            "context": "Title: Perplexity Pro URL Source: http://www.perplexity.ai/properks/ Final URL: https"
-          },
-          {
-            "value": "premium",
-            "context": "wer your deep work with Perplexity Computer, reliable research, premium data, and the top AI models. ## Choose your plan +$40 bonus Com"
-          },
-          {
-            "value": "Free",
-            "context": "and top AI models $17 /month when billed annually Everything in Free and: * Expanded Computer access * Deep research * Access to top"
-          },
-          {
-            "value": "business",
-            "context": "ings? What are the steps I need to take in order to start a new business How do I save on my taxes What's the most cost-effective way to"
-          },
-          {
-            "value": "student",
-            "context": "best robot vacuum for pet hair under $400? Should I pay off my student loans or invest the extra? What does the research say about mag"
-          }
-        ]
-      }
+      "ok": false,
+      "fetchedAt": "2026-12-10T03:11:39.423Z",
+      "error": "HTTP 403 Forbidden"
     },
     {
       "id": "perplexity-enterprise-pricing",
@@ -1166,11 +1111,11 @@
       "sourceLabel": "Enterprise Pricing FAQ",
       "url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
       "ok": true,
-      "fetchedAt": "2026-12-08T23:36:31.289Z",
+      "fetchedAt": "2026-12-10T03:11:39.423Z",
       "title": "Enterprise pricing and billing: Frequently asked questions - Perplexity Help Center",
       "description": "Answers to common questions about Enterprise Pro and Enterprise Max pricing, invoices, and seat billing.",
       "status": 200,
-      "byteLength": 227431,
+      "byteLength": 227580,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1231,7 +1176,7 @@
           },
           {
             "value": "starter",
-            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"starter-pricing\",\"enabled\":true,\"variant\":{\"name\":\"control\",\"enabled\":t"
+            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"starter-pricing\",\"enabled\":true,\"variant\":{\"name\":\"treatment\",\"enabled\""
           },
           {
             "value": "Business",
@@ -1253,11 +1198,11 @@
       "sourceLabel": "Connectors Pricing",
       "url": "https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack",
       "ok": true,
-      "fetchedAt": "2026-12-08T23:36:31.289Z",
+      "fetchedAt": "2026-12-10T03:11:39.424Z",
       "title": "Using the Connector for Slack - Perplexity Help Center",
       "description": "Leverage Slack information for seamless collaboration and rich insights directly in Perplexity.",
       "status": 200,
-      "byteLength": 229833,
+      "byteLength": 229108,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
