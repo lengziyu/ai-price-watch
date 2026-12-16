@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:07:02.982Z",
+  "generatedAt": "2026-12-16T05:59:19.897Z",
   "crawlPolicy": "Fetches public HTML only, preserves source URLs, and records extraction confidence for manual review before publishing.",
   "targets": 13,
   "results": [
@@ -12,7 +12,7 @@
       "sourceLabel": "ChatGPT Pricing",
       "url": "https://chatgpt.com/zh-Hans-CN/pricing/",
       "ok": true,
-      "fetchedAt": "2026-12-15T10:06:57.270Z",
+      "fetchedAt": "2026-12-16T05:59:15.229Z",
       "title": "套餐和价格 | ChatGPT",
       "description": "比较 ChatGPT Plus、Pro、Business 和 Enterprise 套餐及价格，了解月付和年付选项。",
       "status": 200,
@@ -79,11 +79,11 @@
       "sourceLabel": "Codex Pricing",
       "url": "https://developers.openai.com/codex/pricing?codex-usage-limits=business&codex-pricing-plans=business-enterprise",
       "ok": true,
-      "fetchedAt": "2026-12-15T10:06:57.301Z",
+      "fetchedAt": "2026-12-16T05:59:15.255Z",
       "title": "Pricing | ChatGPT Learn",
       "description": "Compare ChatGPT and Codex plans, usage limits, credits, and feature availability.",
       "status": 200,
-      "byteLength": 755494,
+      "byteLength": 755899,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -254,11 +254,11 @@
       "sourceLabel": "Claude Pricing",
       "url": "https://claude.com/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-15T10:06:57.303Z",
+      "fetchedAt": "2026-12-16T05:59:15.257Z",
       "title": "Plans & pricing | Claude by Anthropic",
       "description": "Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.",
       "status": 200,
-      "byteLength": 1479511,
+      "byteLength": 1500253,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -378,36 +378,36 @@
         ],
         "planSignals": [
           {
-            "value": "Enterprise",
-            "context": "y Cookbooks Developer blog Platform Docs Developer docs Console Enterprise Enterprise Overview Claude Code for Enterprise Claude Platform"
+            "value": "Pro",
+            "context": "ncement Introducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no wai"
+          },
+          {
+            "value": "Max",
+            "context": "nt Introducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist"
+          },
+          {
+            "value": "Ultra",
+            "context": "troducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist. Claud"
+          },
+          {
+            "value": "Team",
+            "context": "laude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist. Claude Security"
+          },
+          {
+            "value": "enterprise",
+            "context": "deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout Changelog Cookbooks Platform Docs Claude Academy Commun"
           },
           {
             "value": "education",
             "context": "ancial advisors Financial services Government Healthcare Higher education K-12 teachers Life sciences Manufacturing Nonprofits Browse mar"
           },
           {
-            "value": "Team",
-            "context": "k questions about this page Copy as markdown Pricing Individual Team & Enterprise API Free Try Claude $0 Free for everyone Try Claud"
-          },
-          {
             "value": "Free",
             "context": "page Copy as markdown Pricing Individual Team & Enterprise API Free Try Claude $0 Free for everyone Try Claude Limited usage every"
           },
           {
-            "value": "Pro",
-            "context": "our apps and tools Create Artifacts Claude Design, Slides, Docs Pro For everyday work $17 Per month with annual subscription discou"
-          },
-          {
             "value": "plus",
             "context": "p front). $20 if billed monthly. Try Claude Everything in Free, plus: More usage than Free , every 5 hours and every week * Fable, p"
-          },
-          {
-            "value": "Max",
-            "context": "Projects More Claude models Claude in Chrome and Microsoft 365 Max For all-day work $100 Per month Try Claude Everything in Pro, p"
-          },
-          {
-            "value": "Ultra",
-            "context": "advanced Claude features Priority access at high traffic times Ultra For your longest tasks $200 Per month Try Claude Everything in"
           },
           {
             "value": "Premium",
@@ -433,11 +433,11 @@
       "sourceLabel": "Google AI Plans",
       "url": "https://gemini.google/us/subscriptions/?hl=en",
       "ok": true,
-      "fetchedAt": "2026-12-15T10:06:57.303Z",
+      "fetchedAt": "2026-12-16T05:59:15.258Z",
       "title": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more",
       "description": "Get access to the best of Google AI including Gemini 4 Neon, video generation, Deep Research, and much more. Choose the right plan for you.",
       "status": 200,
-      "byteLength": 310649,
+      "byteLength": 310557,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -540,11 +540,11 @@
       "sourceLabel": "Cursor Pricing",
       "url": "https://cursor.com/cn/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-15T10:06:57.304Z",
+      "fetchedAt": "2026-12-16T05:59:15.258Z",
       "title": "Pricing | Grok",
       "description": "Compare plans — Free, Plus, Premium, Super, Ultra, Teams, and Enterprise. One subscription. Access to everything.",
       "status": 200,
-      "byteLength": 216290,
+      "byteLength": 216360,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -635,7 +635,7 @@
       "sourceLabel": "DeepSeek API Pricing",
       "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-15T10:06:57.305Z",
+      "fetchedAt": "2026-12-16T05:59:15.259Z",
       "title": "模型 & 价格 | DeepSeek API Docs",
       "description": "下表所列模型价格以“百万 tokens”为单位。Token 是模型用来表示自然语言文本的最小单位，可以是一个词、一个数字或一个标点符号等。我们将根据模型输入和输出的总 token 数进行计量计费。",
       "status": 200,
@@ -750,11 +750,11 @@
       "sourceLabel": "Copilot Plans",
       "url": "https://github.com/features/copilot/plans",
       "ok": true,
-      "fetchedAt": "2026-12-15T10:06:57.306Z",
+      "fetchedAt": "2026-12-16T05:59:15.260Z",
       "title": "GitHub Copilot · Plans & pricing for every developer & team · GitHub · GitHub",
       "description": "See plans and pricing for GitHub Copilot. Accelerate your software development with our AI coding agent and agentic tools.",
       "status": 200,
-      "byteLength": 1077575,
+      "byteLength": 1078661,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -885,11 +885,11 @@
       "sourceLabel": "Copilot Billing",
       "url": "https://docs.github.com/copilot/reference/copilot-billing/models-and-pricing",
       "ok": true,
-      "fetchedAt": "2026-12-15T10:06:57.307Z",
+      "fetchedAt": "2026-12-16T05:59:15.260Z",
       "title": "GitHub Copilot 的模型和定价 - GitHub 文档",
       "description": "查看 GitHub Copilot 中可用模型的按词元定价方式以及各种计划的超额用量的参考价格。",
       "status": 200,
-      "byteLength": 712272,
+      "byteLength": 710649,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1018,11 +1018,11 @@
           },
           {
             "value": "Business",
-            "context": "上 GitHub 设置 Copilot 启用 Copilot 为自己设置 为组织设置 为企业进行设置 仅设置 Copilot Business 这一项 为学生设置 为教师和操作系统维护者设置 配置对 AI 模型的访问权限 配置代码评审 配置运行器 与Copilot聊天"
+            "context": "上 GitHub 设置 Copilot 启用 Copilot 为自己设置 为组织设置 为企业进行设置 仅设置 Copilot Business 这一项 为学生设置 为教师和操作系统维护者设置 配置对 AI 模型的访问权限 配置代码评审 配置 Agent Merge 配置"
           },
           {
-            "value": "agent",
-            "context": "Copilot 自定义 Copilot 概述 添加自定义说明 添加个人说明 添加存储库说明 添加组织说明 自定义 cloud agent 个性化云会话 创建自定义代理 添加代理技能 使用挂钩 自定义操作环境 创建自定义环境 配置机密和变量 测试自定义代理 自定义防"
+            "value": "Agent",
+            "context": "pilot Business 这一项 为学生设置 为教师和操作系统维护者设置 配置对 AI 模型的访问权限 配置代码评审 配置 Agent Merge 配置运行器 与Copilot聊天 聊天入门 在 GitHub 中聊天 在 Mobile 中聊天 自定义 Copil"
           },
           {
             "value": "Free",
@@ -1046,7 +1046,7 @@
           },
           {
             "value": "Flash",
-            "context": "opilot中支持的 AI 模型 型号 版本状态 类别 层 阈值（输入令牌） Input 缓存输入 输出 Gemini 3.8 Flash 1 GA Versatile Default Not applicable $0.75 $0.075 $3.75 Gemini"
+            "context": "别 Input 缓存输入 输出 Microsoft 型号 版本状态 类别 Input 缓存输入 输出 MAI-Code-1.1-Flash GA Lightweight $0.20 $0.02 $1.20 MAI Code 2 1 GA Powerful $0.50"
           }
         ]
       }
@@ -1060,11 +1060,11 @@
       "sourceLabel": "X Premium Help",
       "url": "https://help.x.com/en/using-x/x-premium",
       "ok": true,
-      "fetchedAt": "2026-12-15T10:06:57.307Z",
+      "fetchedAt": "2026-12-16T05:59:15.261Z",
       "title": "Just a moment...",
       "description": "",
       "status": 200,
-      "byteLength": 326,
+      "byteLength": 507,
       "fetchMode": "jina_markdown",
       "extraction": {
         "confidence": "review",
@@ -1072,7 +1072,7 @@
         "planSignals": [
           {
             "value": "premium",
-            "context": "le: Just a moment... URL Source: http://help.x.com/en/using-x/x-premium Final URL: https://help.x.com/en/using-x/x-premium Warning: Tar"
+            "context": "le: Just a moment... URL Source: http://help.x.com/en/using-x/x-premium Final URL: https://help.x.com/en/using-x/x-premium Warning: Thi"
           }
         ]
       }
@@ -1086,140 +1086,23 @@
       "sourceLabel": "Premium+ Pricing",
       "url": "https://help.x.com/en/premium-plus-price-update",
       "ok": true,
-      "fetchedAt": "2026-12-15T10:06:57.309Z",
-      "title": "X Premium+ Price Adjustment",
+      "fetchedAt": "2026-12-16T05:59:15.262Z",
+      "title": "Just a moment...",
       "description": "",
       "status": 200,
-      "byteLength": 15259,
+      "byteLength": 342,
       "fetchMode": "jina_markdown",
       "extraction": {
         "confidence": "review",
-        "priceSignals": [
-          {
-            "value": "$3.00",
-            "context": "| | --- | --- | --- | --- | --- | --- | --- | | United States | $3.00 | $32.00 | $8.00 | $84.00 | $40.00 | $395.00 | | United Kingdom"
-          },
-          {
-            "value": "$32.00",
-            "context": "| --- | --- | --- | --- | --- | --- | | United States | $3.00 | $32.00 | $8.00 | $84.00 | $40.00 | $395.00 | | United Kingdom | £3.00"
-          },
-          {
-            "value": "$8.00",
-            "context": "-- | --- | --- | --- | --- | | United States | $3.00 | $32.00 | $8.00 | $84.00 | $40.00 | $395.00 | | United Kingdom | £3.00 | £32.00"
-          },
-          {
-            "value": "$84.00",
-            "context": "| --- | --- | --- | | United States | $3.00 | $32.00 | $8.00 | $84.00 | $40.00 | $395.00 | | United Kingdom | £3.00 | £32.00 | £8.00"
-          },
-          {
-            "value": "$40.00",
-            "context": "--- | --- | | United States | $3.00 | $32.00 | $8.00 | $84.00 | $40.00 | $395.00 | | United Kingdom | £3.00 | £32.00 | £8.00 | £84.00"
-          },
-          {
-            "value": "$395.00",
-            "context": "| | United States | $3.00 | $32.00 | $8.00 | $84.00 | $40.00 | $395.00 | | United Kingdom | £3.00 | £32.00 | £8.00 | £84.00 | £31.00 |"
-          },
-          {
-            "value": "£3.00",
-            "context": "$32.00 | $8.00 | $84.00 | $40.00 | $395.00 | | United Kingdom | £3.00 | £32.00 | £8.00 | £84.00 | £31.00 | £313.00 | | Canada | $3.75"
-          },
-          {
-            "value": "£32.00",
-            "context": "$8.00 | $84.00 | $40.00 | $395.00 | | United Kingdom | £3.00 | £32.00 | £8.00 | £84.00 | £31.00 | £313.00 | | Canada | $3.75 | $40.00"
-          },
-          {
-            "value": "£8.00",
-            "context": "$84.00 | $40.00 | $395.00 | | United Kingdom | £3.00 | £32.00 | £8.00 | £84.00 | £31.00 | £313.00 | | Canada | $3.75 | $40.00 | $10.0"
-          },
-          {
-            "value": "£84.00",
-            "context": "$40.00 | $395.00 | | United Kingdom | £3.00 | £32.00 | £8.00 | £84.00 | £31.00 | £313.00 | | Canada | $3.75 | $40.00 | $10.00 | $105."
-          },
-          {
-            "value": "£31.00",
-            "context": "$395.00 | | United Kingdom | £3.00 | £32.00 | £8.00 | £84.00 | £31.00 | £313.00 | | Canada | $3.75 | $40.00 | $10.00 | $105.00 | $56."
-          },
-          {
-            "value": "£313.00",
-            "context": "| | United Kingdom | £3.00 | £32.00 | £8.00 | £84.00 | £31.00 | £313.00 | | Canada | $3.75 | $40.00 | $10.00 | $105.00 | $56.00 | $560."
-          },
-          {
-            "value": "$3.75",
-            "context": "£3.00 | £32.00 | £8.00 | £84.00 | £31.00 | £313.00 | | Canada | $3.75 | $40.00 | $10.00 | $105.00 | $56.00 | $560.00 | | Australia |"
-          },
-          {
-            "value": "$10.00",
-            "context": "£8.00 | £84.00 | £31.00 | £313.00 | | Canada | $3.75 | $40.00 | $10.00 | $105.00 | $56.00 | $560.00 | | Australia | $4.88 | $51.43 | $"
-          },
-          {
-            "value": "$105.00",
-            "context": "84.00 | £31.00 | £313.00 | | Canada | $3.75 | $40.00 | $10.00 | $105.00 | $56.00 | $560.00 | | Australia | $4.88 | $51.43 | $13.00 | $1"
-          },
-          {
-            "value": "$56.00",
-            "context": "1.00 | £313.00 | | Canada | $3.75 | $40.00 | $10.00 | $105.00 | $56.00 | $560.00 | | Australia | $4.88 | $51.43 | $13.00 | $135.00 | $"
-          },
-          {
-            "value": "$560.00",
-            "context": "13.00 | | Canada | $3.75 | $40.00 | $10.00 | $105.00 | $56.00 | $560.00 | | Australia | $4.88 | $51.43 | $13.00 | $135.00 | $62.00 | $6"
-          },
-          {
-            "value": "$4.88",
-            "context": "| $40.00 | $10.00 | $105.00 | $56.00 | $560.00 | | Australia | $4.88 | $51.43 | $13.00 | $135.00 | $62.00 | $621.00 | | New Zealand"
-          },
-          {
-            "value": "$51.43",
-            "context": "0 | $10.00 | $105.00 | $56.00 | $560.00 | | Australia | $4.88 | $51.43 | $13.00 | $135.00 | $62.00 | $621.00 | | New Zealand | $4.88 |"
-          },
-          {
-            "value": "$13.00",
-            "context": "0 | $105.00 | $56.00 | $560.00 | | Australia | $4.88 | $51.43 | $13.00 | $135.00 | $62.00 | $621.00 | | New Zealand | $4.88 | $51.43 |"
-          },
-          {
-            "value": "$135.00",
-            "context": "00 | $56.00 | $560.00 | | Australia | $4.88 | $51.43 | $13.00 | $135.00 | $62.00 | $621.00 | | New Zealand | $4.88 | $51.43 | $13.00 |"
-          },
-          {
-            "value": "$62.00",
-            "context": "0 | $560.00 | | Australia | $4.88 | $51.43 | $13.00 | $135.00 | $62.00 | $621.00 | | New Zealand | $4.88 | $51.43 | $13.00 | $135.00 |"
-          },
-          {
-            "value": "$621.00",
-            "context": "00 | | Australia | $4.88 | $51.43 | $13.00 | $135.00 | $62.00 | $621.00 | | New Zealand | $4.88 | $51.43 | $13.00 | $135.00 | $70.00 |"
-          },
-          {
-            "value": "$70.00",
-            "context": "| $621.00 | | New Zealand | $4.88 | $51.43 | $13.00 | $135.00 | $70.00 | $691.00 | | Japan | ¥368 | ¥3,916 | ¥980 | ¥10,280 | ¥6,080.0"
-          },
-          {
-            "value": "$691.00",
-            "context": "| | New Zealand | $4.88 | $51.43 | $13.00 | $135.00 | $70.00 | $691.00 | | Japan | ¥368 | ¥3,916 | ¥980 | ¥10,280 | ¥6,080.00 | ¥60,04"
-          },
-          {
-            "value": "¥368",
-            "context": "4.88 | $51.43 | $13.00 | $135.00 | $70.00 | $691.00 | | Japan | ¥368 | ¥3,916 | ¥980 | ¥10,280 | ¥6,080.00 | ¥60,040.00 | | Brazil |"
-          },
-          {
-            "value": "¥3,916",
-            "context": "$51.43 | $13.00 | $135.00 | $70.00 | $691.00 | | Japan | ¥368 | ¥3,916 | ¥980 | ¥10,280 | ¥6,080.00 | ¥60,040.00 | | Brazil | R$15.75"
-          },
-          {
-            "value": "¥980",
-            "context": "$13.00 | $135.00 | $70.00 | $691.00 | | Japan | ¥368 | ¥3,916 | ¥980 | ¥10,280 | ¥6,080.00 | ¥60,040.00 | | Brazil | R$15.75 | R$167"
-          }
-        ],
+        "priceSignals": [],
         "planSignals": [
           {
-            "value": "Premium",
-            "context": "Title: X Premium+ Price Adjustment URL Source: http://help.x.com/en/premium-plus"
+            "value": "premium",
+            "context": "Title: Just a moment... URL Source: http://help.x.com/en/premium-plus-price-update Final URL: https://help.x.com/en/premium-plus"
           },
           {
             "value": "plus",
-            "context": "mium+ Price Adjustment URL Source: http://help.x.com/en/premium-plus-price-update Final URL: https://help.x.com/en/premium-plus-pric"
-          },
-          {
-            "value": "free",
-            "context": "get higher usage limits and early access to new features. * Ad-free timelines: As a Premium+ subscriber, you’ll see fewer ads than"
+            "context": "itle: Just a moment... URL Source: http://help.x.com/en/premium-plus-price-update Final URL: https://help.x.com/en/premium-plus-pric"
           }
         ]
       }
@@ -1233,7 +1116,7 @@
       "sourceLabel": "Pro Perks",
       "url": "https://www.perplexity.ai/properks/",
       "ok": false,
-      "fetchedAt": "2026-12-15T10:06:57.310Z",
+      "fetchedAt": "2026-12-16T05:59:15.263Z",
       "error": "HTTP 403 Forbidden"
     },
     {
@@ -1245,11 +1128,11 @@
       "sourceLabel": "Enterprise Pricing FAQ",
       "url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
       "ok": true,
-      "fetchedAt": "2026-12-15T10:06:57.310Z",
+      "fetchedAt": "2026-12-16T05:59:15.263Z",
       "title": "Enterprise pricing and billing: Frequently asked questions - Perplexity Help Center",
       "description": "Answers to common questions about Enterprise Pro and Enterprise Max pricing, invoices, and seat billing.",
       "status": 200,
-      "byteLength": 229380,
+      "byteLength": 229529,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1332,11 +1215,11 @@
       "sourceLabel": "Connectors Pricing",
       "url": "https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack",
       "ok": true,
-      "fetchedAt": "2026-12-15T10:06:57.310Z",
+      "fetchedAt": "2026-12-16T05:59:15.264Z",
       "title": "Using the Connector for Slack - Perplexity Help Center",
       "description": "Leverage Slack information for seamless collaboration and rich insights directly in Perplexity.",
       "status": 200,
-      "byteLength": 230887,
+      "byteLength": 231036,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
