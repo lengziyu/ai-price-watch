@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:59:19.897Z",
+  "generatedAt": "2026-12-16T21:08:55.638Z",
   "crawlPolicy": "Fetches public HTML only, preserves source URLs, and records extraction confidence for manual review before publishing.",
   "targets": 13,
   "results": [
@@ -12,7 +12,7 @@
       "sourceLabel": "ChatGPT Pricing",
       "url": "https://chatgpt.com/zh-Hans-CN/pricing/",
       "ok": true,
-      "fetchedAt": "2026-12-16T05:59:15.229Z",
+      "fetchedAt": "2026-12-16T21:08:42.592Z",
       "title": "套餐和价格 | ChatGPT",
       "description": "比较 ChatGPT Plus、Pro、Business 和 Enterprise 套餐及价格，了解月付和年付选项。",
       "status": 200,
@@ -79,7 +79,7 @@
       "sourceLabel": "Codex Pricing",
       "url": "https://developers.openai.com/codex/pricing?codex-usage-limits=business&codex-pricing-plans=business-enterprise",
       "ok": true,
-      "fetchedAt": "2026-12-16T05:59:15.255Z",
+      "fetchedAt": "2026-12-16T21:08:42.616Z",
       "title": "Pricing | ChatGPT Learn",
       "description": "Compare ChatGPT and Codex plans, usage limits, credits, and feature availability.",
       "status": 200,
@@ -254,11 +254,11 @@
       "sourceLabel": "Claude Pricing",
       "url": "https://claude.com/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-16T05:59:15.257Z",
+      "fetchedAt": "2026-12-16T21:08:42.617Z",
       "title": "Plans & pricing | Claude by Anthropic",
       "description": "Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.",
       "status": 200,
-      "byteLength": 1500253,
+      "byteLength": 1481634,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -378,36 +378,36 @@
         ],
         "planSignals": [
           {
-            "value": "Pro",
-            "context": "ncement Introducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no wai"
-          },
-          {
-            "value": "Max",
-            "context": "nt Introducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist"
-          },
-          {
-            "value": "Ultra",
-            "context": "troducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist. Claud"
-          },
-          {
-            "value": "Team",
-            "context": "laude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist. Claude Security"
-          },
-          {
-            "value": "enterprise",
-            "context": "deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout Changelog Cookbooks Platform Docs Claude Academy Commun"
+            "value": "Enterprise",
+            "context": "y Cookbooks Developer blog Platform Docs Developer docs Console Enterprise Enterprise Overview Claude Code for Enterprise Claude Platform"
           },
           {
             "value": "education",
-            "context": "ancial advisors Financial services Government Healthcare Higher education K-12 teachers Life sciences Manufacturing Nonprofits Browse mar"
+            "context": "ancial advisors Financial services Government Healthcare Higher education K-12 teachers Life sciences Manufacturing Nonprofits More for e"
+          },
+          {
+            "value": "Team",
+            "context": "k questions about this page Copy as markdown Pricing Individual Team & Enterprise API Free Try Claude $0 Free for everyone Try Claud"
           },
           {
             "value": "Free",
             "context": "page Copy as markdown Pricing Individual Team & Enterprise API Free Try Claude $0 Free for everyone Try Claude Limited usage every"
           },
           {
+            "value": "Pro",
+            "context": "our apps and tools Create Artifacts Claude Design, Slides, Docs Pro For everyday work $17 Per month with annual subscription discou"
+          },
+          {
             "value": "plus",
             "context": "p front). $20 if billed monthly. Try Claude Everything in Free, plus: More usage than Free , every 5 hours and every week * Fable, p"
+          },
+          {
+            "value": "Max",
+            "context": "Projects More Claude models Claude in Chrome and Microsoft 365 Max For all-day work $100 Per month Try Claude Everything in Pro, p"
+          },
+          {
+            "value": "Ultra",
+            "context": "advanced Claude features Priority access at high traffic times Ultra For your longest tasks $200 Per month Try Claude Everything in"
           },
           {
             "value": "Premium",
@@ -433,34 +433,46 @@
       "sourceLabel": "Google AI Plans",
       "url": "https://gemini.google/us/subscriptions/?hl=en",
       "ok": true,
-      "fetchedAt": "2026-12-16T05:59:15.258Z",
+      "fetchedAt": "2026-12-16T21:08:42.618Z",
       "title": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more",
       "description": "Get access to the best of Google AI including Gemini 4 Neon, video generation, Deep Research, and much more. Choose the right plan for you.",
       "status": 200,
-      "byteLength": 310557,
+      "byteLength": 366993,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
         "priceSignals": [
           {
             "value": "$0",
-            "context": "ay help from Google AI to tackle tasks at work, school or home. $0 / month with a Google Account Get started Gemini app Your perso"
+            "context": "tes Free Try Gemini for everyday questions, writing, and ideas. $0 per month with a Google Account Get started Includes: Access to"
           },
           {
             "value": "$4.99",
-            "context": "nd powerful features to boost your productivity and creativity. $4.99 / month Get 2x higher usage access than Free Get started Everyt"
+            "context": "ssential tools to boost productivity and more access to Gemini. $4.99 per month Get started Everything in Free and: More access to Ge"
           },
           {
             "value": "$19.99",
-            "context": "nd powerful features to boost your productivity and creativity. $19.99 / month Get 4x higher usage access than Free Get started Everyt"
+            "context": "ith expanded access to Gemini and bundled Google subscriptions. $19.99 per month Get started Everything in Plus and: Expanded access t"
           },
           {
             "value": "$99.99",
-            "context": "s to the best of Google AI and exclusive features. Starting at: $99.99 / month $99.99 / month: 5x higher usage limits vs. AI Pro $199."
+            "context": "evel of access to the best of Google AI and exclusive features. $99.99 per month $199.99 per month 5x 20x Get started Everything in Pr"
           },
           {
             "value": "$199.99",
-            "context": "99.99 / month $99.99 / month: 5x higher usage limits vs. AI Pro $199.99 / month: 20x higher usage limits vs. AI Pro Get started Everyth"
+            "context": "the best of Google AI and exclusive features. $99.99 per month $199.99 per month 5x 20x Get started Everything in Pro and: 5x higher u"
+          },
+          {
+            "value": "$10",
+            "context": "r Highest Google Developer Program premium Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits Creati"
+          },
+          {
+            "value": "$40",
+            "context": "eloper Program premium Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits Creativity Hide Show Googl"
+          },
+          {
+            "value": "$100",
+            "context": "um Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits Creativity Hide Show Google Flow 15 Usage Limit"
           },
           {
             "value": "$20",
@@ -469,10 +481,6 @@
           {
             "value": "$25",
             "context": "arting at $20 Standard USD per seat per month, billed annually. $25 if billed monthly. Start Team Standard trial Starting at $100 P"
-          },
-          {
-            "value": "$100",
-            "context": "y. $25 if billed monthly. Start Team Standard trial Starting at $100 Premium 5x more usage USD per seat per month, billed annually."
           },
           {
             "value": "$125",
@@ -510,19 +518,19 @@
           },
           {
             "value": "Free",
-            "context": "Tube , and offers . See how Google handles data . United States Free Get everyday help from Google AI to tackle tasks at work, schoo"
+            "context": "Tube , and offers . See how Google handles data . United States Free Try Gemini for everyday questions, writing, and ideas. $0 per m"
           },
           {
             "value": "Plus",
-            "context": "s Gmail, Drive, and Photos Includes Gemini 4 Hydrogen Google AI Plus Get more access to new and powerful features to boost your prod"
-          },
-          {
-            "value": "Flash",
-            "context": "create cinematic scenes and stories with access to Gemini Omni Flash and custom tool creation. Google Search 3 More access to Nano B"
+            "context": "ted Includes: Access to Gemini 15 GB of cloud storage Google AI Plus Unlock essential tools to boost productivity and more access to"
           },
           {
             "value": "Premium",
-            "context": "ids, and more Access Gemini directly in Google apps Google Home Premium (Standard plan) 4 30 days of event history and Gemini features"
+            "context": "es, and more Expanded rate limits in Google Antigravity YouTube Premium Lite individual plan included 2 5 TB of cloud storage See more"
+          },
+          {
+            "value": "Flash",
+            "context": "More Expanded Higher Highest Video generation model access Omni Flash Omni Flash Omni Flash Omni Flash Music generation model access"
           },
           {
             "value": "Enterprise",
@@ -540,11 +548,11 @@
       "sourceLabel": "Cursor Pricing",
       "url": "https://cursor.com/cn/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-16T05:59:15.258Z",
+      "fetchedAt": "2026-12-16T21:08:42.619Z",
       "title": "Pricing | Grok",
       "description": "Compare plans — Free, Plus, Premium, Super, Ultra, Teams, and Enterprise. One subscription. Access to everything.",
       "status": 200,
-      "byteLength": 216360,
+      "byteLength": 215735,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -635,7 +643,7 @@
       "sourceLabel": "DeepSeek API Pricing",
       "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-16T05:59:15.259Z",
+      "fetchedAt": "2026-12-16T21:08:42.620Z",
       "title": "模型 & 价格 | DeepSeek API Docs",
       "description": "下表所列模型价格以“百万 tokens”为单位。Token 是模型用来表示自然语言文本的最小单位，可以是一个词、一个数字或一个标点符号等。我们将根据模型输入和输出的总 token 数进行计量计费。",
       "status": 200,
@@ -750,11 +758,11 @@
       "sourceLabel": "Copilot Plans",
       "url": "https://github.com/features/copilot/plans",
       "ok": true,
-      "fetchedAt": "2026-12-16T05:59:15.260Z",
+      "fetchedAt": "2026-12-16T21:08:42.620Z",
       "title": "GitHub Copilot · Plans & pricing for every developer & team · GitHub · GitHub",
       "description": "See plans and pricing for GitHub Copilot. Accelerate your software development with our AI coding agent and agentic tools.",
       "status": 200,
-      "byteLength": 1078661,
+      "byteLength": 1039610,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -885,11 +893,11 @@
       "sourceLabel": "Copilot Billing",
       "url": "https://docs.github.com/copilot/reference/copilot-billing/models-and-pricing",
       "ok": true,
-      "fetchedAt": "2026-12-16T05:59:15.260Z",
+      "fetchedAt": "2026-12-16T21:08:42.621Z",
       "title": "GitHub Copilot 的模型和定价 - GitHub 文档",
       "description": "查看 GitHub Copilot 中可用模型的按词元定价方式以及各种计划的超额用量的参考价格。",
       "status": 200,
-      "byteLength": 710649,
+      "byteLength": 711552,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1060,11 +1068,11 @@
       "sourceLabel": "X Premium Help",
       "url": "https://help.x.com/en/using-x/x-premium",
       "ok": true,
-      "fetchedAt": "2026-12-16T05:59:15.261Z",
+      "fetchedAt": "2026-12-16T21:08:42.621Z",
       "title": "Just a moment...",
       "description": "",
       "status": 200,
-      "byteLength": 507,
+      "byteLength": 240,
       "fetchMode": "jina_markdown",
       "extraction": {
         "confidence": "review",
@@ -1072,7 +1080,7 @@
         "planSignals": [
           {
             "value": "premium",
-            "context": "le: Just a moment... URL Source: http://help.x.com/en/using-x/x-premium Final URL: https://help.x.com/en/using-x/x-premium Warning: Thi"
+            "context": "le: Just a moment... URL Source: http://help.x.com/en/using-x/x-premium Final URL: https://help.x.com/en/using-x/x-premium Warning: Tar"
           }
         ]
       }
@@ -1086,11 +1094,11 @@
       "sourceLabel": "Premium+ Pricing",
       "url": "https://help.x.com/en/premium-plus-price-update",
       "ok": true,
-      "fetchedAt": "2026-12-16T05:59:15.262Z",
+      "fetchedAt": "2026-12-16T21:08:42.622Z",
       "title": "Just a moment...",
       "description": "",
       "status": 200,
-      "byteLength": 342,
+      "byteLength": 256,
       "fetchMode": "jina_markdown",
       "extraction": {
         "confidence": "review",
@@ -1115,9 +1123,18 @@
       "surface": "membership-rates",
       "sourceLabel": "Pro Perks",
       "url": "https://www.perplexity.ai/properks/",
-      "ok": false,
-      "fetchedAt": "2026-12-16T05:59:15.263Z",
-      "error": "HTTP 403 Forbidden"
+      "ok": true,
+      "fetchedAt": "2026-12-16T21:08:42.623Z",
+      "title": "Just a moment...",
+      "description": "",
+      "status": 200,
+      "byteLength": 469,
+      "fetchMode": "jina_markdown",
+      "extraction": {
+        "confidence": "low",
+        "priceSignals": [],
+        "planSignals": []
+      }
     },
     {
       "id": "perplexity-enterprise-pricing",
@@ -1128,11 +1145,11 @@
       "sourceLabel": "Enterprise Pricing FAQ",
       "url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
       "ok": true,
-      "fetchedAt": "2026-12-16T05:59:15.263Z",
+      "fetchedAt": "2026-12-16T21:08:42.623Z",
       "title": "Enterprise pricing and billing: Frequently asked questions - Perplexity Help Center",
       "description": "Answers to common questions about Enterprise Pro and Enterprise Max pricing, invoices, and seat billing.",
       "status": 200,
-      "byteLength": 229529,
+      "byteLength": 229248,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1215,11 +1232,11 @@
       "sourceLabel": "Connectors Pricing",
       "url": "https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack",
       "ok": true,
-      "fetchedAt": "2026-12-16T05:59:15.264Z",
+      "fetchedAt": "2026-12-16T21:08:42.624Z",
       "title": "Using the Connector for Slack - Perplexity Help Center",
       "description": "Leverage Slack information for seamless collaboration and rich insights directly in Perplexity.",
       "status": 200,
-      "byteLength": 231036,
+      "byteLength": 230755,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
