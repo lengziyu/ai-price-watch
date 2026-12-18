@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:57:17.451Z",
+  "generatedAt": "2026-12-18T17:44:49.524Z",
   "crawlPolicy": "Fetches public HTML only, preserves source URLs, and records extraction confidence for manual review before publishing.",
   "targets": 13,
   "results": [
@@ -12,34 +12,34 @@
       "sourceLabel": "ChatGPT Pricing",
       "url": "https://chatgpt.com/zh-Hans-CN/pricing/",
       "ok": true,
-      "fetchedAt": "2026-12-17T17:57:13.298Z",
+      "fetchedAt": "2026-12-18T17:44:48.097Z",
       "title": "套餐和价格 | ChatGPT",
       "description": "比较 ChatGPT Plus、Pro、Business 和 Enterprise 套餐及价格，了解月付和年付选项。",
       "status": 200,
-      "byteLength": 334836,
+      "byteLength": 334965,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
         "priceSignals": [
           {
             "value": "$0",
-            "context": "erprise 套餐定价 Individual Business & Enterprise 免费版 日常任务的智能解决方案 US$0 /月 获取免费版 GPT-6 文字对话次数不限 带上传功能的消息数量受限 图像生成受限 语音聊天数量受限 有限使用深度研究 记"
+            "context": "Enterprise 套餐定价 Individual Business & Enterprise 免费版 智能处理日常任务 US$0 / 月 免费使用 与 GPT-6 进行不限次数的文字对话 含上传文件的消息数量有限 图像生成次数有限 语音对话额度有限 深度研"
           },
           {
             "value": "$8",
-            "context": "odex 的有限使用 已有套餐？请参阅 计费帮助 ⁠ 无限制的文本聊天需遵守防滥用规范。 了解更多 ⁠ Go 扩展访问权限 US$8 /月 获取 Go 免费套餐中的全部内容，以及： 包含工具调用的消息数量更多 更高的上传额度 更高的图片生成额度 语音聊天数量更"
+            "context": "使用额度有限 已有套餐？查看 账单帮助 ⁠ 不限次数的文字对话仍受防滥用机制约束。 了解更多 ⁠ Go 享受更多使用额度 US$8 / 月 订阅 Go 包含免费版的全部功能，以及： 可发送更多使用工具的消息 更多上传次数 更多图像生成次数 更多语音对话额度"
           },
           {
             "value": "$20",
-            "context": "忆 此套餐可能包含广告。 了解更多 ⁠ 无限制的文本聊天需遵守防滥用规范。 了解更多 ⁠ Plus 借助先进智能，成就更多 US$20 /月 订阅 Plus 包含 Go 的全部功能，以及： 包括 GPT-6.3 在内的高级推理模型 dot，你的主动型助手 更多消"
+            "context": "可能包含广告。 了解更多 ⁠ 不限次数的文字对话仍受防滥用机制约束。 了解更多 ⁠ Plus 借助更强大的智能完成更多任务 US$20 / 月 订阅 Plus 包含 Go 的全部功能，以及： 包括 GPT-6.3 在内的高级推理模型 主动型助手 dot 更高的消"
           },
           {
             "value": "$100",
-            "context": "Codex 使用额度 抢先体验新功能 存在使用限制 ⁠ 。 dot 限时提供更多使用额度。 Pro 大幅提升工作效率 起价 US$100 /月 获取 Pro 版本 Plus 中的全部内容，以及： 3 档用量，任你选择 每周用量高于 Plus 我们能力最强的前沿 P"
+            "context": "x 使用额度 智能体可跨应用和文件执行操作 有使用限制 ⁠ 。 dot 使用额度限时提升。 Pro 有效提升工作效率 起价 US$100 / 月 订阅 Pro 包含 Plus 的全部功能，以及： 3 档使用额度任你选择 每周使用额度高于 Plus 我们最强大的前沿"
           },
           {
             "value": "$500",
-            "context": "话 能承担更多任务的 dot 更快的图像生成 最高深度研究用量 最大的记忆容量和上下文窗口 抢先体验新工具和模型 每月最高 US$500 的 API 额度，助你构建自己的应用和智能体。**** 通过 Skydive，让电脑操作跟上思路 无限使用，但须遵守防滥用规则"
+            "context": "可承担更多任务 更快的图像生成速度 最高的深度研究额度 最大的记忆容量和最长的上下文 抢先体验新工具和模型 每月可获得最高 US$500 的 API 额度，用于构建自己的应用和智能体。**** 借助 Skydive，让电脑操作跟上你的思维速度 不限量使用仍受防滥用"
           },
           {
             "value": "$200",
@@ -57,15 +57,15 @@
           },
           {
             "value": "Enterprise",
-            "context": "能 学习 Codex Business 定价 下载 登录 免费注册 ChatGPT 定价 查看我们的个人、Business 和 Enterprise 套餐定价 Individual Business & Enterprise 免费版 日常任务的智能解决方案 US$0 /月 获"
+            "context": "能 学习 Codex Business 定价 下载 登录 免费注册 ChatGPT 定价 查看我们的个人、Business 和 Enterprise 套餐定价 Individual Business & Enterprise 免费版 智能处理日常任务 US$0 / 月 免费使"
           },
           {
             "value": "Plus",
-            "context": "片生成额度 语音聊天数量更多 更长的记忆 此套餐可能包含广告。 了解更多 ⁠ 无限制的文本聊天需遵守防滥用规范。 了解更多 ⁠ Plus 借助先进智能，成就更多 US$20 /月 订阅 Plus 包含 Go 的全部功能，以及： 包括 GPT-6.3 在内的高级推理"
+            "context": "次数 更多语音对话额度 更持久的记忆 此套餐可能包含广告。 了解更多 ⁠ 不限次数的文字对话仍受防滥用机制约束。 了解更多 ⁠ Plus 借助更强大的智能完成更多任务 US$20 / 月 订阅 Plus 包含 Go 的全部功能，以及： 包括 GPT-6.3 在内的"
           },
           {
             "value": "Pro",
-            "context": "目、定时任务和自定义 GPT 更多 Codex 使用额度 抢先体验新功能 存在使用限制 ⁠ 。 dot 限时提供更多使用额度。 Pro 大幅提升工作效率 起价 US$100 /月 获取 Pro 版本 Plus 中的全部内容，以及： 3 档用量，任你选择 每周用量"
+            "context": "、网页端和移动端享有更高的 Codex 使用额度 智能体可跨应用和文件执行操作 有使用限制 ⁠ 。 dot 使用额度限时提升。 Pro 有效提升工作效率 起价 US$100 / 月 订阅 Pro 包含 Plus 的全部功能，以及： 3 档使用额度任你选择 每周使"
           }
         ]
       }
@@ -79,11 +79,11 @@
       "sourceLabel": "Codex Pricing",
       "url": "https://developers.openai.com/codex/pricing?codex-usage-limits=business&codex-pricing-plans=business-enterprise",
       "ok": true,
-      "fetchedAt": "2026-12-17T17:57:13.329Z",
+      "fetchedAt": "2026-12-18T17:44:48.123Z",
       "title": "Pricing | ChatGPT Learn",
       "description": "Compare ChatGPT and Codex plans, usage limits, credits, and feature availability.",
       "status": 200,
-      "byteLength": 754129,
+      "byteLength": 755508,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -216,7 +216,7 @@
           },
           {
             "value": "Team",
-            "context": "e Admin plugin Feature Configuration Dots Space Sites Teams and Team Tasks ChatGPT in Slack and Teams Workspace connections Local co"
+            "context": "eview Improving the threat model Notifications FAQ Daybreak Red Team Quickstart Codex Security plugin Quickstart Run a security scan"
           },
           {
             "value": "Education",
@@ -254,11 +254,11 @@
       "sourceLabel": "Claude Pricing",
       "url": "https://claude.com/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-17T17:57:13.331Z",
+      "fetchedAt": "2026-12-18T17:44:48.125Z",
       "title": "Plans & pricing | Claude by Anthropic",
       "description": "Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.",
       "status": 200,
-      "byteLength": 1482194,
+      "byteLength": 1480395,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -269,7 +269,7 @@
           },
           {
             "value": "$17",
-            "context": "ate Artifacts Claude Design, Slides, Docs Pro For everyday work $17 Per month with annual subscription discount ( $200 billed up fr"
+            "context": "ign, Slides, Docs, Sheets and Whiteboards Pro For everyday work $17 Per month with annual subscription discount ( $200 billed up fr"
           },
           {
             "value": "$200",
@@ -383,7 +383,7 @@
           },
           {
             "value": "education",
-            "context": "ancial advisors Financial services Government Healthcare Higher education K-12 teachers Life sciences Manufacturing Nonprofits More for e"
+            "context": "ancial advisors Financial services Government Healthcare Higher education K-12 teachers Life sciences Manufacturing Nonprofits Browse mar"
           },
           {
             "value": "Team",
@@ -395,7 +395,7 @@
           },
           {
             "value": "Pro",
-            "context": "our apps and tools Create Artifacts Claude Design, Slides, Docs Pro For everyday work $17 Per month with annual subscription discou"
+            "context": "e Artifacts Claude Design, Slides, Docs, Sheets and Whiteboards Pro For everyday work $17 Per month with annual subscription discou"
           },
           {
             "value": "plus",
@@ -433,11 +433,11 @@
       "sourceLabel": "Google AI Plans",
       "url": "https://gemini.google/us/subscriptions/?hl=en",
       "ok": true,
-      "fetchedAt": "2026-12-17T17:57:13.331Z",
+      "fetchedAt": "2026-12-18T17:44:48.126Z",
       "title": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more",
       "description": "Get access to the best of Google AI including Gemini 4 Neon, video generation, Deep Research, and much more. Choose the right plan for you.",
       "status": 200,
-      "byteLength": 366993,
+      "byteLength": 367684,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -460,7 +460,7 @@
           },
           {
             "value": "$199.99",
-            "context": "the best of Google AI and exclusive features. $99.99 per month $199.99 per month 5x 20x Get started Everything in Pro and: 5x higher u"
+            "context": "the best of Google AI and exclusive features. $99.99 per month $199.99 per month 5x 20x Get started Everything in Pro and: Higher usag"
           },
           {
             "value": "$10",
@@ -548,11 +548,11 @@
       "sourceLabel": "Cursor Pricing",
       "url": "https://cursor.com/cn/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-17T17:57:13.332Z",
+      "fetchedAt": "2026-12-18T17:44:48.126Z",
       "title": "Pricing | Grok",
       "description": "Compare plans — Free, Plus, Premium, Super, Ultra, Teams, and Enterprise. One subscription. Access to everything.",
       "status": 200,
-      "byteLength": 215735,
+      "byteLength": 217052,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -643,7 +643,7 @@
       "sourceLabel": "DeepSeek API Pricing",
       "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-17T17:57:13.333Z",
+      "fetchedAt": "2026-12-18T17:44:48.127Z",
       "title": "模型 & 价格 | DeepSeek API Docs",
       "description": "下表所列模型价格以“百万 tokens”为单位。Token 是模型用来表示自然语言文本的最小单位，可以是一个词、一个数字或一个标点符号等。我们将根据模型输入和输出的总 token 数进行计量计费。",
       "status": 200,
@@ -758,11 +758,11 @@
       "sourceLabel": "Copilot Plans",
       "url": "https://github.com/features/copilot/plans",
       "ok": true,
-      "fetchedAt": "2026-12-17T17:57:13.334Z",
+      "fetchedAt": "2026-12-18T17:44:48.128Z",
       "title": "GitHub Copilot · Plans & pricing for every developer & team · GitHub · GitHub",
       "description": "See plans and pricing for GitHub Copilot. Accelerate your software development with our AI coding agent and agentic tools.",
       "status": 200,
-      "byteLength": 1039716,
+      "byteLength": 1039896,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -893,7 +893,7 @@
       "sourceLabel": "Copilot Billing",
       "url": "https://docs.github.com/copilot/reference/copilot-billing/models-and-pricing",
       "ok": true,
-      "fetchedAt": "2026-12-17T17:57:13.334Z",
+      "fetchedAt": "2026-12-18T17:44:48.129Z",
       "title": "GitHub Copilot 的模型和定价 - GitHub 文档",
       "description": "查看 GitHub Copilot 中可用模型的按词元定价方式以及各种计划的超额用量的参考价格。",
       "status": 200,
@@ -1067,23 +1067,9 @@
       "surface": "membership-rates",
       "sourceLabel": "X Premium Help",
       "url": "https://help.x.com/en/using-x/x-premium",
-      "ok": true,
-      "fetchedAt": "2026-12-17T17:57:13.335Z",
-      "title": "Just a moment...",
-      "description": "",
-      "status": 200,
-      "byteLength": 507,
-      "fetchMode": "jina_markdown",
-      "extraction": {
-        "confidence": "review",
-        "priceSignals": [],
-        "planSignals": [
-          {
-            "value": "premium",
-            "context": "le: Just a moment... URL Source: http://help.x.com/en/using-x/x-premium Final URL: https://help.x.com/en/using-x/x-premium Warning: Thi"
-          }
-        ]
-      }
+      "ok": false,
+      "fetchedAt": "2026-12-18T17:44:48.129Z",
+      "error": "HTTP 401 Unauthorized"
     },
     {
       "id": "x-premium-plus-pricing",
@@ -1093,27 +1079,9 @@
       "surface": "membership-rates",
       "sourceLabel": "Premium+ Pricing",
       "url": "https://help.x.com/en/premium-plus-price-update",
-      "ok": true,
-      "fetchedAt": "2026-12-17T17:57:13.336Z",
-      "title": "Just a moment...",
-      "description": "",
-      "status": 200,
-      "byteLength": 342,
-      "fetchMode": "jina_markdown",
-      "extraction": {
-        "confidence": "review",
-        "priceSignals": [],
-        "planSignals": [
-          {
-            "value": "premium",
-            "context": "Title: Just a moment... URL Source: http://help.x.com/en/premium-plus-price-update Final URL: https://help.x.com/en/premium-plus"
-          },
-          {
-            "value": "plus",
-            "context": "itle: Just a moment... URL Source: http://help.x.com/en/premium-plus-price-update Final URL: https://help.x.com/en/premium-plus-pric"
-          }
-        ]
-      }
+      "ok": false,
+      "fetchedAt": "2026-12-18T17:44:48.131Z",
+      "error": "HTTP 401 Unauthorized"
     },
     {
       "id": "perplexity-pro-perks",
@@ -1124,8 +1092,8 @@
       "sourceLabel": "Pro Perks",
       "url": "https://www.perplexity.ai/properks/",
       "ok": false,
-      "fetchedAt": "2026-12-17T17:57:13.337Z",
-      "error": "HTTP 403 Forbidden"
+      "fetchedAt": "2026-12-18T17:44:48.131Z",
+      "error": "HTTP 401 Unauthorized"
     },
     {
       "id": "perplexity-enterprise-pricing",
@@ -1135,84 +1103,9 @@
       "surface": "membership-rates",
       "sourceLabel": "Enterprise Pricing FAQ",
       "url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
-      "ok": true,
-      "fetchedAt": "2026-12-17T17:57:13.338Z",
-      "title": "Enterprise pricing and billing: Frequently asked questions - Perplexity Help Center",
-      "description": "Answers to common questions about Enterprise Pro and Enterprise Max pricing, invoices, and seat billing.",
-      "status": 200,
-      "byteLength": 230458,
-      "fetchMode": "direct_html",
-      "extraction": {
-        "confidence": "review",
-        "priceSignals": [
-          {
-            "value": "$40",
-            "context": "one. There are two pricing tiers: Enterprise Pro : Each seat is $40 per month or $400 per year (a discount of approximately 16.7% v"
-          },
-          {
-            "value": "$400",
-            "context": "o pricing tiers: Enterprise Pro : Each seat is $40 per month or $400 per year (a discount of approximately 16.7% versus monthly subs"
-          },
-          {
-            "value": "$325",
-            "context": "7% versus monthly subscriptions). Enterprise Max : Each seat is $325 per month or $3,250 per year. Discounts may be available for la"
-          },
-          {
-            "value": "$3,250",
-            "context": "subscriptions). Enterprise Max : Each seat is $325 per month or $3,250 per year. Discounts may be available for larger teams (250+ mem"
-          }
-        ],
-        "planSignals": [
-          {
-            "value": "Enterprise",
-            "context": "Enterprise pricing and billing: Frequently asked questions - Perplexity He"
-          },
-          {
-            "value": "Premium",
-            "context": "ling Account & Sign-In Privacy & Data Connectors & Integrations Premium Data Sources Comet Mobile Apps Perplexity API Promotions & Part"
-          },
-          {
-            "value": "free",
-            "context": "voice? Can I get an invoice or pay by wire transfer? Is there a free trial of Enterprise Pro or Enterprise Max? How do I add my VAT"
-          },
-          {
-            "value": "Pro",
-            "context": "ce or pay by wire transfer? Is there a free trial of Enterprise Pro or Enterprise Max? How do I add my VAT number to my invoices fo"
-          },
-          {
-            "value": "Max",
-            "context": "transfer? Is there a free trial of Enterprise Pro or Enterprise Max? How do I add my VAT number to my invoices for the reverse char"
-          },
-          {
-            "value": "Education",
-            "context": "view billing? Why hasn’t my bill changed after I removed users? Education, nonprofit, and government discounts Are there discounts for ed"
-          },
-          {
-            "value": "team",
-            "context": "tion and assigns them to people, so a seat can be moved between team members without buying a new one. There are two pricing tiers:"
-          },
-          {
-            "value": "agent",
-            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"agent-mintlify-slack\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"en"
-          },
-          {
-            "value": "hobby",
-            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"hobby-abuse-scan\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enable"
-          },
-          {
-            "value": "starter",
-            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"starter-pricing\",\"enabled\":true,\"variant\":{\"name\":\"treatment\",\"enabled\""
-          },
-          {
-            "value": "Business",
-            "context": "ty-pro-airtel-promo\"},{\"title\":\"Perplexity and American Express Business Offers\",\"href\":\"/help-center/en/articles/20261002-perplexity-an"
-          },
-          {
-            "value": "student",
-            "context": "rican-express-business-promotion\"},{\"title\":\"How to verify your student status\",\"href\":\"/help-center/en/articles/12162294-how-to-verify"
-          }
-        ]
-      }
+      "ok": false,
+      "fetchedAt": "2026-12-18T17:44:48.132Z",
+      "error": "HTTP 401 Unauthorized"
     },
     {
       "id": "perplexity-connectors",
@@ -1222,92 +1115,9 @@
       "surface": "membership-rates",
       "sourceLabel": "Connectors Pricing",
       "url": "https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack",
-      "ok": true,
-      "fetchedAt": "2026-12-17T17:57:13.338Z",
-      "title": "Using the Connector for Slack - Perplexity Help Center",
-      "description": "Leverage Slack information for seamless collaboration and rich insights directly in Perplexity.",
-      "status": 200,
-      "byteLength": 231965,
-      "fetchMode": "direct_html",
-      "extraction": {
-        "confidence": "review",
-        "priceSignals": [
-          {
-            "value": "$20",
-            "context": "and Enterprise Max users. Our plans start at: Perplexity Pro : $20/month or $200/year Perplexity Max : $200/month or $2,000/year O"
-          },
-          {
-            "value": "$200",
-            "context": "se Max users. Our plans start at: Perplexity Pro : $20/month or $200/year Perplexity Max : $200/month or $2,000/year Or, for organiz"
-          },
-          {
-            "value": "$2,000",
-            "context": "ity Pro : $20/month or $200/year Perplexity Max : $200/month or $2,000/year Or, for organizations: Enterprise Pro : $40/month or $400/"
-          },
-          {
-            "value": "$40",
-            "context": "00/month or $2,000/year Or, for organizations: Enterprise Pro : $40/month or $400/year per seat Enterprise Max : $325/month or $3,2"
-          },
-          {
-            "value": "$400",
-            "context": "2,000/year Or, for organizations: Enterprise Pro : $40/month or $400/year per seat Enterprise Max : $325/month or $3,250/year per se"
-          },
-          {
-            "value": "$325",
-            "context": "terprise Pro : $40/month or $400/year per seat Enterprise Max : $325/month or $3,250/year per seat This article explains what subscr"
-          },
-          {
-            "value": "$3,250",
-            "context": "$40/month or $400/year per seat Enterprise Max : $325/month or $3,250/year per seat This article explains what subscription is best f"
-          }
-        ],
-        "planSignals": [
-          {
-            "value": "Enterprise",
-            "context": "Perplexity Help Center home page English Help Center Perplexity Enterprise Computer Perplexity API Contact support Contact support Search."
-          },
-          {
-            "value": "Pro",
-            "context": "ta Connectors & Integrations File App Connectors for Perplexity Pro subscribers FAQ: File App Connectors for Pro subscribers Connec"
-          },
-          {
-            "value": "Premium",
-            "context": "t a Connector Proposal Role-based access control for connectors Premium Data Sources Comet Mobile Apps Perplexity API Promotions & Part"
-          },
-          {
-            "value": "team",
-            "context": "ew feature for Perplexity users that integrates Slack with your team’s workflows by searching and synthesizing insights from convers"
-          },
-          {
-            "value": "Max",
-            "context": "Connector for Slack is available to Perplexity Pro, Perplexity Max, Enterprise Pro and Enterprise Max users. Our plans start at: P"
-          },
-          {
-            "value": "agent",
-            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"agent-mintlify-slack\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"en"
-          },
-          {
-            "value": "hobby",
-            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"hobby-abuse-scan\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enable"
-          },
-          {
-            "value": "starter",
-            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"starter-pricing\",\"enabled\":true,\"variant\":{\"name\":\"treatment\",\"enabled\""
-          },
-          {
-            "value": "Education",
-            "context": "cles/10354907-why-can-t-i-see-my-pro-status\"},{\"title\":\"What is Education Pro?\",\"href\":\"/help-center/en/articles/12590157-what-is-educati"
-          },
-          {
-            "value": "Business",
-            "context": "ty-pro-airtel-promo\"},{\"title\":\"Perplexity and American Express Business Offers\",\"href\":\"/help-center/en/articles/20261002-perplexity-an"
-          },
-          {
-            "value": "student",
-            "context": "rican-express-business-promotion\"},{\"title\":\"How to verify your student status\",\"href\":\"/help-center/en/articles/12162294-how-to-verify"
-          }
-        ]
-      }
+      "ok": false,
+      "fetchedAt": "2026-12-18T17:44:48.132Z",
+      "error": "HTTP 401 Unauthorized"
     }
   ]
 }
