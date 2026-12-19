@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:44:49.524Z",
+  "generatedAt": "2026-12-19T17:09:44.536Z",
   "crawlPolicy": "Fetches public HTML only, preserves source URLs, and records extraction confidence for manual review before publishing.",
   "targets": 13,
   "results": [
@@ -12,11 +12,11 @@
       "sourceLabel": "ChatGPT Pricing",
       "url": "https://chatgpt.com/zh-Hans-CN/pricing/",
       "ok": true,
-      "fetchedAt": "2026-12-18T17:44:48.097Z",
+      "fetchedAt": "2026-12-19T17:09:35.810Z",
       "title": "套餐和价格 | ChatGPT",
       "description": "比较 ChatGPT Plus、Pro、Business 和 Enterprise 套餐及价格，了解月付和年付选项。",
       "status": 200,
-      "byteLength": 334965,
+      "byteLength": 335800,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -31,11 +31,11 @@
           },
           {
             "value": "$20",
-            "context": "可能包含广告。 了解更多 ⁠ 不限次数的文字对话仍受防滥用机制约束。 了解更多 ⁠ Plus 借助更强大的智能完成更多任务 US$20 / 月 订阅 Plus 包含 Go 的全部功能，以及： 包括 GPT-6.3 在内的高级推理模型 主动型助手 dot 更高的消"
+            "context": "可能包含广告。 了解更多 ⁠ 不限次数的文字对话仍受防滥用机制约束。 了解更多 ⁠ Plus 借助更强大的智能完成更多任务 US$20 / 月 订阅 Plus 包含 Go 的全部功能，以及： 包括 GPT-6.3 在内的高级推理模型 dot，主动为你提供帮助的助"
           },
           {
             "value": "$100",
-            "context": "x 使用额度 智能体可跨应用和文件执行操作 有使用限制 ⁠ 。 dot 使用额度限时提升。 Pro 有效提升工作效率 起价 US$100 / 月 订阅 Pro 包含 Plus 的全部功能，以及： 3 档使用额度任你选择 每周使用额度高于 Plus 我们最强大的前沿"
+            "context": "用和文件执行操作 支持实时视频的语音对话 存在使用限制 ⁠ 。 dot 使用额度限时提升。 Pro 有效提升工作效率 起价 US$100 / 月 订阅 Pro 包含 Plus 的全部功能，以及： 3 档使用额度任你选择 每周使用额度高于 Plus 我们最强大的前沿"
           },
           {
             "value": "$500",
@@ -65,7 +65,7 @@
           },
           {
             "value": "Pro",
-            "context": "、网页端和移动端享有更高的 Codex 使用额度 智能体可跨应用和文件执行操作 有使用限制 ⁠ 。 dot 使用额度限时提升。 Pro 有效提升工作效率 起价 US$100 / 月 订阅 Pro 包含 Plus 的全部功能，以及： 3 档使用额度任你选择 每周使"
+            "context": "Codex 使用额度 智能体可跨应用和文件执行操作 支持实时视频的语音对话 存在使用限制 ⁠ 。 dot 使用额度限时提升。 Pro 有效提升工作效率 起价 US$100 / 月 订阅 Pro 包含 Plus 的全部功能，以及： 3 档使用额度任你选择 每周使"
           }
         ]
       }
@@ -79,11 +79,11 @@
       "sourceLabel": "Codex Pricing",
       "url": "https://developers.openai.com/codex/pricing?codex-usage-limits=business&codex-pricing-plans=business-enterprise",
       "ok": true,
-      "fetchedAt": "2026-12-18T17:44:48.123Z",
+      "fetchedAt": "2026-12-19T17:09:35.847Z",
       "title": "Pricing | ChatGPT Learn",
       "description": "Compare ChatGPT and Codex plans, usage limits, credits, and feature availability.",
       "status": 200,
-      "byteLength": 755508,
+      "byteLength": 790807,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -254,11 +254,11 @@
       "sourceLabel": "Claude Pricing",
       "url": "https://claude.com/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-18T17:44:48.125Z",
+      "fetchedAt": "2026-12-19T17:09:35.848Z",
       "title": "Plans & pricing | Claude by Anthropic",
       "description": "Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.",
       "status": 200,
-      "byteLength": 1480395,
+      "byteLength": 1500352,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -293,7 +293,7 @@
           },
           {
             "value": "$500",
-            "context": "ining on your content by default Mix and match seat types Up to $500 per month in pooled API credits † Enterprise For large business"
+            "context": "ining on your content by default Mix and match seat types Up to $500 per month in pooled API credits † Enterprise For teams of 20+ w"
           },
           {
             "value": "$0.20",
@@ -378,36 +378,36 @@
         ],
         "planSignals": [
           {
-            "value": "Enterprise",
-            "context": "y Cookbooks Developer blog Platform Docs Developer docs Console Enterprise Enterprise Overview Claude Code for Enterprise Claude Platform"
+            "value": "Pro",
+            "context": "ncement Introducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no wai"
+          },
+          {
+            "value": "Max",
+            "context": "nt Introducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist"
+          },
+          {
+            "value": "Ultra",
+            "context": "troducing Claude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist. Claud"
+          },
+          {
+            "value": "Team",
+            "context": "laude Duet Claude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist. Claude Security"
+          },
+          {
+            "value": "enterprise",
+            "context": "deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout Changelog Cookbooks Platform Docs Claude Academy Commun"
           },
           {
             "value": "education",
             "context": "ancial advisors Financial services Government Healthcare Higher education K-12 teachers Life sciences Manufacturing Nonprofits Browse mar"
           },
           {
-            "value": "Team",
-            "context": "k questions about this page Copy as markdown Pricing Individual Team & Enterprise API Free Try Claude $0 Free for everyone Try Claud"
-          },
-          {
             "value": "Free",
             "context": "page Copy as markdown Pricing Individual Team & Enterprise API Free Try Claude $0 Free for everyone Try Claude Limited usage every"
           },
           {
-            "value": "Pro",
-            "context": "e Artifacts Claude Design, Slides, Docs, Sheets and Whiteboards Pro For everyday work $17 Per month with annual subscription discou"
-          },
-          {
             "value": "plus",
             "context": "p front). $20 if billed monthly. Try Claude Everything in Free, plus: More usage than Free , every 5 hours and every week * Fable, p"
-          },
-          {
-            "value": "Max",
-            "context": "Projects More Claude models Claude in Chrome and Microsoft 365 Max For all-day work $100 Per month Try Claude Everything in Pro, p"
-          },
-          {
-            "value": "Ultra",
-            "context": "advanced Claude features Priority access at high traffic times Ultra For your longest tasks $200 Per month Try Claude Everything in"
           },
           {
             "value": "Premium",
@@ -433,46 +433,34 @@
       "sourceLabel": "Google AI Plans",
       "url": "https://gemini.google/us/subscriptions/?hl=en",
       "ok": true,
-      "fetchedAt": "2026-12-18T17:44:48.126Z",
+      "fetchedAt": "2026-12-19T17:09:35.850Z",
       "title": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more",
       "description": "Get access to the best of Google AI including Gemini 4 Neon, video generation, Deep Research, and much more. Choose the right plan for you.",
       "status": 200,
-      "byteLength": 367684,
+      "byteLength": 311286,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
         "priceSignals": [
           {
             "value": "$0",
-            "context": "tes Free Try Gemini for everyday questions, writing, and ideas. $0 per month with a Google Account Get started Includes: Access to"
+            "context": "ay help from Google AI to tackle tasks at work, school or home. $0 / month with a Google Account Get started Gemini app Your perso"
           },
           {
             "value": "$4.99",
-            "context": "ssential tools to boost productivity and more access to Gemini. $4.99 per month Get started Everything in Free and: More access to Ge"
+            "context": "nd powerful features to boost your productivity and creativity. $4.99 / month Get 2x higher usage access than Free Get started Everyt"
           },
           {
             "value": "$19.99",
-            "context": "ith expanded access to Gemini and bundled Google subscriptions. $19.99 per month Get started Everything in Plus and: Expanded access t"
+            "context": "nd powerful features to boost your productivity and creativity. $19.99 / month Get 4x higher usage access than Free Get started Everyt"
           },
           {
             "value": "$99.99",
-            "context": "evel of access to the best of Google AI and exclusive features. $99.99 per month $199.99 per month 5x 20x Get started Everything in Pr"
+            "context": "s to the best of Google AI and exclusive features. Starting at: $99.99 / month $99.99 / month: 5x higher usage limits vs. AI Pro $199."
           },
           {
             "value": "$199.99",
-            "context": "the best of Google AI and exclusive features. $99.99 per month $199.99 per month 5x 20x Get started Everything in Pro and: Higher usag"
-          },
-          {
-            "value": "$10",
-            "context": "r Highest Google Developer Program premium Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits Creati"
-          },
-          {
-            "value": "$40",
-            "context": "eloper Program premium Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits Creativity Hide Show Googl"
-          },
-          {
-            "value": "$100",
-            "context": "um Google Cloud credits $10 monthly credits $40 monthly credits $100 monthly credits Creativity Hide Show Google Flow 15 Usage Limit"
+            "context": "99.99 / month $99.99 / month: 5x higher usage limits vs. AI Pro $199.99 / month: 20x higher usage limits vs. AI Pro Get started Everyth"
           },
           {
             "value": "$20",
@@ -481,6 +469,10 @@
           {
             "value": "$25",
             "context": "arting at $20 Standard USD per seat per month, billed annually. $25 if billed monthly. Start Team Standard trial Starting at $100 P"
+          },
+          {
+            "value": "$100",
+            "context": "y. $25 if billed monthly. Start Team Standard trial Starting at $100 Premium 5x more usage USD per seat per month, billed annually."
           },
           {
             "value": "$125",
@@ -518,19 +510,19 @@
           },
           {
             "value": "Free",
-            "context": "Tube , and offers . See how Google handles data . United States Free Try Gemini for everyday questions, writing, and ideas. $0 per m"
+            "context": "Tube , and offers . See how Google handles data . United States Free Get everyday help from Google AI to tackle tasks at work, schoo"
           },
           {
             "value": "Plus",
-            "context": "ted Includes: Access to Gemini 15 GB of cloud storage Google AI Plus Unlock essential tools to boost productivity and more access to"
-          },
-          {
-            "value": "Premium",
-            "context": "es, and more Expanded rate limits in Google Antigravity YouTube Premium Lite individual plan included 2 5 TB of cloud storage See more"
+            "context": "cross Gmail, Drive, and Photos Includes Gemini Helium Google AI Plus Get more access to new and powerful features to boost your prod"
           },
           {
             "value": "Flash",
-            "context": "More Expanded Higher Highest Video generation model access Omni Flash Omni Flash Omni Flash Omni Flash Music generation model access"
+            "context": "create cinematic scenes and stories with access to Gemini Omni Flash and custom tool creation. Google Search 3 More access to Nano B"
+          },
+          {
+            "value": "Premium",
+            "context": "ids, and more Access Gemini directly in Google apps Google Home Premium (Standard plan) 4 30 days of event history and Gemini features"
           },
           {
             "value": "Enterprise",
@@ -548,7 +540,7 @@
       "sourceLabel": "Cursor Pricing",
       "url": "https://cursor.com/cn/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-18T17:44:48.126Z",
+      "fetchedAt": "2026-12-19T17:09:35.851Z",
       "title": "Pricing | Grok",
       "description": "Compare plans — Free, Plus, Premium, Super, Ultra, Teams, and Enterprise. One subscription. Access to everything.",
       "status": 200,
@@ -643,7 +635,7 @@
       "sourceLabel": "DeepSeek API Pricing",
       "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
       "ok": true,
-      "fetchedAt": "2026-12-18T17:44:48.127Z",
+      "fetchedAt": "2026-12-19T17:09:35.852Z",
       "title": "模型 & 价格 | DeepSeek API Docs",
       "description": "下表所列模型价格以“百万 tokens”为单位。Token 是模型用来表示自然语言文本的最小单位，可以是一个词、一个数字或一个标点符号等。我们将根据模型输入和输出的总 token 数进行计量计费。",
       "status": 200,
@@ -758,11 +750,11 @@
       "sourceLabel": "Copilot Plans",
       "url": "https://github.com/features/copilot/plans",
       "ok": true,
-      "fetchedAt": "2026-12-18T17:44:48.128Z",
+      "fetchedAt": "2026-12-19T17:09:35.853Z",
       "title": "GitHub Copilot · Plans & pricing for every developer & team · GitHub · GitHub",
       "description": "See plans and pricing for GitHub Copilot. Accelerate your software development with our AI coding agent and agentic tools.",
       "status": 200,
-      "byteLength": 1039896,
+      "byteLength": 1034507,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -875,7 +867,7 @@
           },
           {
             "value": "Flash",
-            "context": "OpenAI GPT-6.2 Sol OpenAI GPT-6.3 Astra Microsoft MAI-Code-1.1-Flash Microsoft MAI Code 2 Microsoft MAI Code 2 Flash Google Gemini 3"
+            "context": "OpenAI GPT-6.3 Astra Microsoft MAI Code 2 Microsoft MAI Code 2 Flash Google Gemini 3.8 Flash Google Gemini 4 Argon Google Gemini 4 C"
           },
           {
             "value": "Education",
@@ -893,11 +885,11 @@
       "sourceLabel": "Copilot Billing",
       "url": "https://docs.github.com/copilot/reference/copilot-billing/models-and-pricing",
       "ok": true,
-      "fetchedAt": "2026-12-18T17:44:48.129Z",
+      "fetchedAt": "2026-12-19T17:09:35.854Z",
       "title": "GitHub Copilot 的模型和定价 - GitHub 文档",
       "description": "查看 GitHub Copilot 中可用模型的按词元定价方式以及各种计划的超额用量的参考价格。",
       "status": 200,
-      "byteLength": 711514,
+      "byteLength": 710619,
       "fetchMode": "direct_html",
       "extraction": {
         "confidence": "review",
@@ -1054,7 +1046,7 @@
           },
           {
             "value": "Flash",
-            "context": "别 Input 缓存输入 输出 Microsoft 型号 版本状态 类别 Input 缓存输入 输出 MAI-Code-1.1-Flash GA Lightweight $0.20 $0.02 $1.20 MAI Code 2 1 GA Powerful $0.50"
+            "context": "缓存输入 输出 MAI Code 2 1 GA Powerful $0.50 $0.025 $2.50 MAI Code 2 Flash 2 GA Lightweight $0.05 $0.005 $0.25 xAI（可解释的人工智能） 注意 Models wit"
           }
         ]
       }
@@ -1067,9 +1059,23 @@
       "surface": "membership-rates",
       "sourceLabel": "X Premium Help",
       "url": "https://help.x.com/en/using-x/x-premium",
-      "ok": false,
-      "fetchedAt": "2026-12-18T17:44:48.129Z",
-      "error": "HTTP 401 Unauthorized"
+      "ok": true,
+      "fetchedAt": "2026-12-19T17:09:35.855Z",
+      "title": "Just a moment...",
+      "description": "",
+      "status": 200,
+      "byteLength": 557,
+      "fetchMode": "jina_markdown",
+      "extraction": {
+        "confidence": "review",
+        "priceSignals": [],
+        "planSignals": [
+          {
+            "value": "premium",
+            "context": "le: Just a moment... URL Source: http://help.x.com/en/using-x/x-premium Final URL: https://help.x.com/en/using-x/x-premium Warning: Tar"
+          }
+        ]
+      }
     },
     {
       "id": "x-premium-plus-pricing",
@@ -1079,9 +1085,27 @@
       "surface": "membership-rates",
       "sourceLabel": "Premium+ Pricing",
       "url": "https://help.x.com/en/premium-plus-price-update",
-      "ok": false,
-      "fetchedAt": "2026-12-18T17:44:48.131Z",
-      "error": "HTTP 401 Unauthorized"
+      "ok": true,
+      "fetchedAt": "2026-12-19T17:09:35.857Z",
+      "title": "Just a moment...",
+      "description": "",
+      "status": 200,
+      "byteLength": 573,
+      "fetchMode": "jina_markdown",
+      "extraction": {
+        "confidence": "review",
+        "priceSignals": [],
+        "planSignals": [
+          {
+            "value": "premium",
+            "context": "Title: Just a moment... URL Source: http://help.x.com/en/premium-plus-price-update Final URL: https://help.x.com/en/premium-plus"
+          },
+          {
+            "value": "plus",
+            "context": "itle: Just a moment... URL Source: http://help.x.com/en/premium-plus-price-update Final URL: https://help.x.com/en/premium-plus-pric"
+          }
+        ]
+      }
     },
     {
       "id": "perplexity-pro-perks",
@@ -1091,9 +1115,80 @@
       "surface": "membership-rates",
       "sourceLabel": "Pro Perks",
       "url": "https://www.perplexity.ai/properks/",
-      "ok": false,
-      "fetchedAt": "2026-12-18T17:44:48.131Z",
-      "error": "HTTP 401 Unauthorized"
+      "ok": true,
+      "fetchedAt": "2026-12-19T17:09:35.858Z",
+      "title": "Perplexity Pro",
+      "description": "",
+      "status": 200,
+      "byteLength": 11921,
+      "fetchMode": "jina_markdown",
+      "extraction": {
+        "confidence": "review",
+        "priceSignals": [
+          {
+            "value": "$40",
+            "context": "arch, premium data, and the top AI models. ## Choose your plan +$40 bonus Computer credits LIMITED TIME Popular Advanced answers an"
+          },
+          {
+            "value": "$17",
+            "context": "credits LIMITED TIME Popular Advanced answers and top AI models $17 /month when billed annually Everything in Free and: * Expanded"
+          },
+          {
+            "value": "$350",
+            "context": "reate polished documents & apps * More usage limits and memory +$350 bonus Computer credits LIMITED TIME Maximum usage and top perfo"
+          },
+          {
+            "value": "$167",
+            "context": "Computer credits LIMITED TIME Maximum usage and top performance $167 /month when billed annually Everything in Pro and: * Maximum Co"
+          },
+          {
+            "value": "$18.7",
+            "context": "in 2025? AI-native infrastructure leads 2025 SaaS funding with $18.7B raised across 340 deals, a 72% YoY increase. ![Image 8](https:"
+          },
+          {
+            "value": "$28",
+            "context": "l SaaS for healthcare and fintech saw median deal sizes rise to $28M, up from $19M in 2024. ![Image 10](https://www.perplexity.ai/s"
+          },
+          {
+            "value": "$19",
+            "context": "lthcare and fintech saw median deal sizes rise to $28M, up from $19M in 2024. ![Image 10](https://www.perplexity.ai/static/images/d"
+          },
+          {
+            "value": "$9.2",
+            "context": "/statista-avatar.svg)Statista Developer tooling ranked third at $9.2B in total funding. crunchbase Late-stage valuations in AI SaaS"
+          },
+          {
+            "value": "$10",
+            "context": "hree closest competitors' latest earnings. Which DTC brands hit $10M+ revenue in their first year? What's Shopify's market share vs"
+          },
+          {
+            "value": "$400",
+            "context": "ulate an attic? What's the best robot vacuum for pet hair under $400? Should I pay off my student loans or invest the extra? What do"
+          }
+        ],
+        "planSignals": [
+          {
+            "value": "Pro",
+            "context": "Title: Perplexity Pro URL Source: http://www.perplexity.ai/properks/ Final URL: https"
+          },
+          {
+            "value": "premium",
+            "context": "wer your deep work with Perplexity Computer, reliable research, premium data, and the top AI models. ## Choose your plan +$40 bonus Com"
+          },
+          {
+            "value": "Free",
+            "context": "and top AI models $17 /month when billed annually Everything in Free and: * Expanded Computer access * Deep research * Access to top"
+          },
+          {
+            "value": "business",
+            "context": "ings? What are the steps I need to take in order to start a new business How do I save on my taxes What's the most cost-effective way to"
+          },
+          {
+            "value": "student",
+            "context": "best robot vacuum for pet hair under $400? Should I pay off my student loans or invest the extra? What does the research say about mag"
+          }
+        ]
+      }
     },
     {
       "id": "perplexity-enterprise-pricing",
@@ -1103,9 +1198,84 @@
       "surface": "membership-rates",
       "sourceLabel": "Enterprise Pricing FAQ",
       "url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
-      "ok": false,
-      "fetchedAt": "2026-12-18T17:44:48.132Z",
-      "error": "HTTP 401 Unauthorized"
+      "ok": true,
+      "fetchedAt": "2026-12-19T17:09:35.858Z",
+      "title": "Enterprise pricing and billing: Frequently asked questions - Perplexity Help Center",
+      "description": "Answers to common questions about Enterprise Pro and Enterprise Max pricing, invoices, and seat billing.",
+      "status": 200,
+      "byteLength": 227478,
+      "fetchMode": "direct_html",
+      "extraction": {
+        "confidence": "review",
+        "priceSignals": [
+          {
+            "value": "$40",
+            "context": "one. There are two pricing tiers: Enterprise Pro : Each seat is $40 per month or $400 per year (a discount of approximately 16.7% v"
+          },
+          {
+            "value": "$400",
+            "context": "o pricing tiers: Enterprise Pro : Each seat is $40 per month or $400 per year (a discount of approximately 16.7% versus monthly subs"
+          },
+          {
+            "value": "$325",
+            "context": "7% versus monthly subscriptions). Enterprise Max : Each seat is $325 per month or $3,250 per year. Discounts may be available for la"
+          },
+          {
+            "value": "$3,250",
+            "context": "subscriptions). Enterprise Max : Each seat is $325 per month or $3,250 per year. Discounts may be available for larger teams (250+ mem"
+          }
+        ],
+        "planSignals": [
+          {
+            "value": "Enterprise",
+            "context": "Enterprise pricing and billing: Frequently asked questions - Perplexity He"
+          },
+          {
+            "value": "Premium",
+            "context": "ling Account & Sign-In Privacy & Data Connectors & Integrations Premium Data Sources Comet Mobile Apps Perplexity API Promotions & Part"
+          },
+          {
+            "value": "free",
+            "context": "voice? Can I get an invoice or pay by wire transfer? Is there a free trial of Enterprise Pro or Enterprise Max? How do I add my VAT"
+          },
+          {
+            "value": "Pro",
+            "context": "ce or pay by wire transfer? Is there a free trial of Enterprise Pro or Enterprise Max? How do I add my VAT number to my invoices fo"
+          },
+          {
+            "value": "Max",
+            "context": "transfer? Is there a free trial of Enterprise Pro or Enterprise Max? How do I add my VAT number to my invoices for the reverse char"
+          },
+          {
+            "value": "Education",
+            "context": "view billing? Why hasn’t my bill changed after I removed users? Education, nonprofit, and government discounts Are there discounts for ed"
+          },
+          {
+            "value": "team",
+            "context": "tion and assigns them to people, so a seat can be moved between team members without buying a new one. There are two pricing tiers:"
+          },
+          {
+            "value": "agent",
+            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"agent-mintlify-slack\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"en"
+          },
+          {
+            "value": "hobby",
+            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"hobby-abuse-scan\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enable"
+          },
+          {
+            "value": "starter",
+            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"starter-pricing\",\"enabled\":true,\"variant\":{\"name\":\"treatment\",\"enabled\""
+          },
+          {
+            "value": "Business",
+            "context": "ty-pro-airtel-promo\"},{\"title\":\"Perplexity and American Express Business Offers\",\"href\":\"/en/articles/20261002-perplexity-and-american-e"
+          },
+          {
+            "value": "student",
+            "context": "rican-express-business-promotion\"},{\"title\":\"How to verify your student status\",\"href\":\"/en/articles/12162294-how-to-verify-your-studen"
+          }
+        ]
+      }
     },
     {
       "id": "perplexity-connectors",
@@ -1115,9 +1285,92 @@
       "surface": "membership-rates",
       "sourceLabel": "Connectors Pricing",
       "url": "https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack",
-      "ok": false,
-      "fetchedAt": "2026-12-18T17:44:48.132Z",
-      "error": "HTTP 401 Unauthorized"
+      "ok": true,
+      "fetchedAt": "2026-12-19T17:09:35.859Z",
+      "title": "Using the Connector for Slack - Perplexity Help Center",
+      "description": "Leverage Slack information for seamless collaboration and rich insights directly in Perplexity.",
+      "status": 200,
+      "byteLength": 230315,
+      "fetchMode": "direct_html",
+      "extraction": {
+        "confidence": "review",
+        "priceSignals": [
+          {
+            "value": "$20",
+            "context": "and Enterprise Max users. Our plans start at: Perplexity Pro : $20/month or $200/year Perplexity Max : $200/month or $2,000/year O"
+          },
+          {
+            "value": "$200",
+            "context": "se Max users. Our plans start at: Perplexity Pro : $20/month or $200/year Perplexity Max : $200/month or $2,000/year Or, for organiz"
+          },
+          {
+            "value": "$2,000",
+            "context": "ity Pro : $20/month or $200/year Perplexity Max : $200/month or $2,000/year Or, for organizations: Enterprise Pro : $40/month or $400/"
+          },
+          {
+            "value": "$40",
+            "context": "00/month or $2,000/year Or, for organizations: Enterprise Pro : $40/month or $400/year per seat Enterprise Max : $325/month or $3,2"
+          },
+          {
+            "value": "$400",
+            "context": "2,000/year Or, for organizations: Enterprise Pro : $40/month or $400/year per seat Enterprise Max : $325/month or $3,250/year per se"
+          },
+          {
+            "value": "$325",
+            "context": "terprise Pro : $40/month or $400/year per seat Enterprise Max : $325/month or $3,250/year per seat This article explains what subscr"
+          },
+          {
+            "value": "$3,250",
+            "context": "$40/month or $400/year per seat Enterprise Max : $325/month or $3,250/year per seat This article explains what subscription is best f"
+          }
+        ],
+        "planSignals": [
+          {
+            "value": "Enterprise",
+            "context": "Perplexity Help Center home page English Help Center Perplexity Enterprise Computer Perplexity API Contact support Contact support Search."
+          },
+          {
+            "value": "Pro",
+            "context": "ta Connectors & Integrations File App Connectors for Perplexity Pro subscribers FAQ: File App Connectors for Pro subscribers Connec"
+          },
+          {
+            "value": "Premium",
+            "context": "t a Connector Proposal Role-based access control for connectors Premium Data Sources Comet Mobile Apps Perplexity API Promotions & Part"
+          },
+          {
+            "value": "team",
+            "context": "ew feature for Perplexity users that integrates Slack with your team’s workflows by searching and synthesizing insights from convers"
+          },
+          {
+            "value": "Max",
+            "context": "Connector for Slack is available to Perplexity Pro, Perplexity Max, Enterprise Pro and Enterprise Max users. Our plans start at: P"
+          },
+          {
+            "value": "agent",
+            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"agent-mintlify-slack\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"en"
+          },
+          {
+            "value": "hobby",
+            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"hobby-abuse-scan\",\"enabled\":true,\"variant\":{\"name\":\"disabled\",\"enable"
+          },
+          {
+            "value": "starter",
+            "context": ":false,\"feature_enabled\":true},\"impressionData\":false},{\"name\":\"starter-pricing\",\"enabled\":true,\"variant\":{\"name\":\"treatment\",\"enabled\""
+          },
+          {
+            "value": "Education",
+            "context": "cles/10354907-why-can-t-i-see-my-pro-status\"},{\"title\":\"What is Education Pro?\",\"href\":\"/en/articles/12590157-what-is-education-pro\"}]},{"
+          },
+          {
+            "value": "Business",
+            "context": "ty-pro-airtel-promo\"},{\"title\":\"Perplexity and American Express Business Offers\",\"href\":\"/en/articles/20261002-perplexity-and-american-e"
+          },
+          {
+            "value": "student",
+            "context": "rican-express-business-promotion\"},{\"title\":\"How to verify your student status\",\"href\":\"/en/articles/12162294-how-to-verify-your-studen"
+          }
+        ]
+      }
     }
   ]
 }
